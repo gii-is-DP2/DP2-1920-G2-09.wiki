@@ -15,5 +15,6 @@
 
 ***
 
-## **Plantilla de historias de usuario**
-![Plantilla de historias de usuario](https://imgur.com/MMzxu0c)
+## **[Plantilla de historias de usuario](https://imgur.com/MMzxu0c)**
+Cada historia de usuario debe contener ejemplos de uso/especificación y al menos un escenario positivo y negativo.
+
