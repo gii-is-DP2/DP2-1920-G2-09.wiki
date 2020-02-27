@@ -89,7 +89,7 @@
 
 **Quiero** poder añadir valoraciones en los productos
 
-**Para** que otros usuarios vean qué productos son mejores, y para ayudarme a saber la calidad de los productos que me interesan
+**Para** que otros usuarios vean qué productos son mejores y expresar mi opinión sobre el producto
 
 **Ejemplos de uso:**
 * Un usuario selecciona el producto que ha comprado, sale la información completa y añade una valoración positiva.
@@ -98,20 +98,20 @@
 
 ***
 
-## **HU03**
+## **HU06**
 
-**Funcionalidad:** Un usuario de la web puede añadir un producto a su carrito de la compra
+**Funcionalidad:** Un usuario de la web puede añadir comentarios
 
 **Como** usuario de la web 
 
-**Quiero** poder añadir un producto a mi carrito de la compra
+**Quiero** poder añadir comentarios a los productos
 
-**Para** tenerlo guardado en esa sección y comprarlo posteriormente
+**Para** expresar mi opinión sobre el producto de una forma más amplia que con una valoración.
 
 **Ejemplos de uso:**
-* Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado, elige la cantidad de unidades que desea, hace clic en el botón de añadir al carrito y el producto se añade.
+* Un usuario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, añade el comentario y este se muestra públicamente.
 
-* Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado, elige la cantidad de unidades que desea, hace clic en el botón de añadir al carrito y el producto no se añade porque la cantidad seleccionada es superior al stock disponible.
+* Un usuario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima.
 
 ***
 
