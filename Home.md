@@ -12,7 +12,7 @@
 ***
 
 ## **Historias de usuario (provisionales)**
-**HU01**
+## **HU01**
 
 **Funcionalidad:** Un usuario de la web puede ver los productos disponibles.
 
