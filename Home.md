@@ -16,9 +16,14 @@
 
 **Como** usuario de la web 
 
-**Quiero** poder ver los productos que ofrece la clínica junto con su descripción, precio y stock 
+**Quiero** poder ver los productos que ofrece la clínica junto con su nombre, precio y stock 
 
 **Para** ver que productos puedo comprar en la web
+
+**Ejemplos de uso**
+* Un usuario entra a la web, selecciona la sección de productos y se le muestra los productos que ofrece la clínica junto con la información de los mismos.
+
+* Un usuario entra a la web, selecciona la sección de productos y no se le muestra ningún producto porque no hay ningún producto añadido al sistema.
 
 ***
 
