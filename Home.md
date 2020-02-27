@@ -13,6 +13,7 @@
 
 ## **Historias de usuario (provisionales)**
 **HU01**
+
 **Funcionalidad:** Un usuario de la web puede ver los productos disponibles.
 
 **Como** usuario de la web 
@@ -21,7 +22,7 @@
 
 **Para** ver que productos puedo comprar en la web
 
-**Ejemplos de uso**
+**Ejemplos de uso:**
 * Un usuario entra a la web, selecciona la sección de productos y se le muestra los productos que ofrece la clínica junto con la información de los mismos.
 
 * Un usuario entra a la web, selecciona la sección de productos y no se le muestra ningún producto porque no hay ningún producto añadido al sistema.
