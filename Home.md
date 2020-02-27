@@ -28,14 +28,43 @@
 * Un usuario entra a la web, selecciona la sección de productos y no se le muestra ningún producto porque no hay ningún producto añadido al sistema.
 
 ***
-**HU02**
+## **HU02**
 
+**Funcionalidad:** Un usuario de la web puede ver la información completa de un producto
+
+**Como** usuario de la web 
+
+**Quiero** poder ver la información completa de un producto que ofrece la clínica
+
+**Para** decidir si cumple con mis necesidades y debo comprarlo
+
+**Ejemplos de uso:**
+* Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado y se le expone la información completa del mismo.
+
+* Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado y el stock que aparece en esta vista no se corresponde con el que se mostraba en la vista anterior porque otro usuario lo ha comprado en ese intervalo de tiempo.
+
+***
+
+## **HU03**
+
+**Funcionalidad:** Un usuario de la web puede añadir un producto a su carrito de la compra
+
+**Como** usuario de la web 
+
+**Quiero** poder añadir un producto a mi carrito de la compra
+
+**Para** tenerlo guardado en esa sección y comprarlo posteriormente
+
+**Ejemplos de uso:**
+* Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado, elige la cantidad de unidades que desea, hace clic en el botón de añadir al carrito y el producto se añade.
+
+* Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado, elige la cantidad de unidades que desea, hace clic en el botón de añadir al carrito y el producto no se añade porque la cantidad seleccionada es superior al stock disponible.
 
 ***
 
 ## **[Plantilla de historias de usuario](https://imgur.com/MMzxu0c)**
 Cada historia de usuario debe contener ejemplos de uso/especificación y al menos un escenario positivo y negativo.
-Toda esta información se encuentra explicada en el siguiente enlace: [Ejemplos de uso y escenarios](https://learn-eu-central-1-prod-fleet01-xythos.s3-eu-central-1.amazonaws.com/5ac734ed505df/6830229?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%27T02%2520-%2520BDD.pdf&response-content-type=application%2Fpdf&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20200225T171427Z&X-Amz-SignedHeaders=host&X-Amz-Expires=21600&X-Amz-Credential=AKIAZH6WM4PLYI3L4QWN%2F20200225%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Signature=d0ce400225af0c0686ce231d9b40d3117ec76c1ff36dd24dd3dcb9b324420062)
+Toda esta información se encuentra explicada en las diapositivas del Tema 2 de DP2.
 
 ***
 
