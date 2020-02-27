@@ -12,6 +12,13 @@
 ***
 
 ## **Historias de usuario (provisionales)**
+**Funcionalidad:** Un usuario de la web puede ver los productos disponibles.
+**Como** Usuario de la web
+**Quiero** poder ver los productos que ofrece la clínica junto con su descripción, precio y stock
+**Para** ver que productos puedo comprar en la web
+
+***
+
 
 ***
 
