@@ -12,6 +12,7 @@
 ***
 
 ## **Historias de usuario (provisionales)**
+**HU01**
 **Funcionalidad:** Un usuario de la web puede ver los productos disponibles.
 
 **Como** usuario de la web 
@@ -26,6 +27,7 @@
 * Un usuario entra a la web, selecciona la sección de productos y no se le muestra ningún producto porque no hay ningún producto añadido al sistema.
 
 ***
+**HU02**
 
 
 ***
