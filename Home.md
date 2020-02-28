@@ -207,6 +207,23 @@
 * El usuario selecciona la sección de todas las recetas y no le aparece ninguna porque nunca ha tenido recetas.
 
 ***
+
+## **HU12**
+
+**Funcionalidad:** El administrador del sistema puede cancelar un pedido
+
+**Como** administrador del sistema
+
+**Quiero** poder cancelar un pedido
+
+**Para** evitar que un pedido se quede sin atender por algún motivo
+
+**Ejemplos de uso:**
+* 
+
+* 
+
+***
 ## **[Plantilla de historias de usuario](https://imgur.com/MMzxu0c)**
 Cada historia de usuario debe contener ejemplos de uso/especificación y al menos un escenario positivo y negativo.
 Toda esta información se encuentra explicada en las diapositivas del Tema 2 de DP2.
