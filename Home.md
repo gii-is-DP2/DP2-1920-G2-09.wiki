@@ -224,6 +224,57 @@
 * 
 
 ***
+
+## **HU13**
+
+**Funcionalidad:** El administrador puede añadir un paseo
+
+**Como** administrador de la web
+
+**Quiero** poder añadir paseos
+
+**Para** recomendar diferentes rutas a los usuarios por donde pasear a sus mascotas.
+
+**Ejemplos de uso:**
+* El administrador descubre una ruta idónea para pasear a las mascotas y la añade a la web.
+
+* El administrador descubre una ruta idónea para pasear a las mascotas, sin embargo, dada la naturaleza de la misma, no es posible añadirla.
+
+***
+
+## **HU14**
+
+**Funcionalidad:** El administrador puede gestionar los paseos
+
+**Como** administrador de la web
+
+**Quiero** poder gestionar los paseos
+
+**Para** que recomendar siempre las mejores rutas a los usuarios por donde pasear a sus mascotas.
+
+**Ejemplos de uso:**
+* El administrador descubre que uno de los paseos puede mejorar, lo selecciona y lo edita para hacer una ruta mejor.
+
+* El administrador descubre que uno de los paseos ya no puede realizarse y, por tanto, lo elimina.
+
+***
+
+## **HU15**
+
+**Funcionalidad:** El usuario puede ver los paseos disponibles
+
+**Como** usuario de la web
+
+**Quiero** poder ver los paseos existentes
+
+**Para** conocer las mejores rutas para pasear a mi mascota
+
+**Ejemplos de uso:**
+* El usuario selecciona la sección de paseos y observa una lista donde se muestran todas los paseos recomendados.
+
+* El usuario selecciona la sección de paseos y no le aparece ninguno porque no hay paseos recomendados.
+
+***
 ## **[Plantilla de historias de usuario](https://imgur.com/MMzxu0c)**
 Cada historia de usuario debe contener ejemplos de uso/especificación y al menos un escenario positivo y negativo.
 Toda esta información se encuentra explicada en las diapositivas del Tema 2 de DP2.
