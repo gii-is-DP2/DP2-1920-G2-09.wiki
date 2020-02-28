@@ -64,6 +64,23 @@
 
 ## **HU04**
 
+**Funcionalidad:** Un usuario de la web puede gestionar un producto en su carrito de la compra
+
+**Como** usuario de la web 
+
+**Quiero** poder gestionar los productos en mi carrito de la compra
+
+**Para** modificar lo guardado en esa sección y comprarlo posteriormente, o no
+
+**Ejemplos de uso:**
+* Un usuario entra a la web, selecciona su carrito, se le muestra los productos almacenados en esta sección, selecciona el producto deseado, elige la  nueva cantidad de unidades que desea, hace clic en el botón de guardar y el producto se modifica.
+
+* Un usuario entra a la web, selecciona su carrito, se le muestra los productos almacenados en esta sección, selecciona el producto deseado, elige la nueva cantidad de unidades que desea, hace clic en el botón de guardar y el producto no se modifica porque la cantidad seleccionada es superior al stock disponible.
+
+***
+
+## **HU05**
+
 **Funcionalidad:** Un usuario de la web puede hacer un pedido 
 
 **Como** usuario de la web 
@@ -81,7 +98,7 @@
 
 ***
 
-## **HU05**
+## **HU06**
 
 **Funcionalidad:** Un usuario de la web puede valorar un producto
 
@@ -98,7 +115,7 @@
 
 ***
 
-## **HU06**
+## **HU07**
 
 **Funcionalidad:** Un usuario de la web puede añadir comentarios
 
@@ -115,7 +132,7 @@
 
 ***
 
-## **HU07**
+## **HU08**
 
 **Funcionalidad:** El administrador de la web puede gestionar los comentarios
 
@@ -132,7 +149,7 @@
 
 ***
 
-## **HU08**
+## **HU09**
 
 **Funcionalidad:** El administrador del sistema puede gestionar los productos que vende la clínica
 
