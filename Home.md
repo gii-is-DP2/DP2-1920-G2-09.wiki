@@ -172,6 +172,39 @@
 
 * El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto que desea actualizar, selecciona la opción de "quitar de la venta", pulsa el botón de actualizar y el producto no se muestra a los usuarios de la web.
 
+***
+
+## **HU10**
+
+**Funcionalidad:** El veterinario puede introducir una receta a un usuario
+
+**Como** veterinario de la clínica 
+
+**Quiero** poder adjuntar a un usuario una receta
+
+**Para** que la tenga siempre accesible.
+
+**Ejemplos de uso:**
+* El veterinario busca a un usuario y le adjunta a su perfil una receta con el tratamiento que debe seguir su mascota.
+
+* El veterinario busca ...
+
+***
+
+## **HU11**
+
+**Funcionalidad:** El usuario puede ver el histórico de sus recetas
+
+**Como** usuario de la web
+
+**Quiero** poder ver un histórico de mis recetas
+
+**Para** conocer las veces que mi mascota ha estado enferma y la evolución que ha ido teniendo.
+
+**Ejemplos de uso:**
+* El usuario selecciona la sección de todas las recetas y observa una lista donde se muestran todas las recetas que ha tenido en algún momento.
+
+* El usuario selecciona la sección de todas las recetas y no le aparece ninguna porque nunca ha tenido recetas.
 
 ***
 ## **[Plantilla de historias de usuario](https://imgur.com/MMzxu0c)**
