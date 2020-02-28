@@ -2,12 +2,12 @@
 
 ## **Entidades nuevas a añadir (provisionales)**
 
-* ### Producto
-* ### Carrito de la compra
-* ### Pedido
-* ### Paseos
-* ### Comentarios
-* ### Recetas
+* Producto
+* Carrito de la compra
+* Pedido
+* Paseos
+* Comentarios
+* Recetas
 
 ***
 
@@ -116,6 +116,23 @@
 ***
 
 ## **HU07**
+
+**Funcionalidad:** El administrador de la web puede gestionar los comentarios
+
+**Como** administrador de la web 
+
+**Quiero** poder gestionar los comentarios a los productos
+
+**Para** moderar posibles debates que tengan lugar sobre un producto.
+
+**Ejemplos de uso:**
+* El administrador selecciona un producto, sale toda la información, incluidos los comentarios. Observa que uno de ellos es SPAM y lo suprime.
+
+* El administrador selecciona un producto, sale toda la información, incluidos los comentarios. Elimina uno de ellos porque lo considera inapropiado. El usuario que lo había escrito realiza otro comentario indicando su descontento por la censura recibida.
+
+***
+
+## **HU08**
 
 **Funcionalidad:** El administrador del sistema puede gestionar los productos que vende la clínica
 
