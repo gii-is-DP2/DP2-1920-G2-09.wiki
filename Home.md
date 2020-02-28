@@ -275,6 +275,23 @@
 * El usuario selecciona la sección de paseos y no le aparece ninguno porque no hay paseos recomendados.
 
 ***
+
+## **HU16**
+
+**Funcionalidad:** Un veterinario puede añadir una valoración prioritaria a un producto
+
+**Como** veterinario
+
+**Quiero** poder añadir comentarios a los productos
+
+**Para** dar a conocer mi visión como experto
+
+**Ejemplos de uso:**
+* Un veterinario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, añade el comentario y este se muestra de forma destaca y con mayor prioridad sobre los demás comentarios.
+
+* Un veterinario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima.
+
+***
 ## **[Plantilla de historias de usuario](https://imgur.com/MMzxu0c)**
 Cada historia de usuario debe contener ejemplos de uso/especificación y al menos un escenario positivo y negativo.
 Toda esta información se encuentra explicada en las diapositivas del Tema 2 de DP2.
