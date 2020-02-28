@@ -216,12 +216,12 @@
 
 **Quiero** poder cancelar un pedido
 
-**Para** evitar que un pedido se quede sin atender por algún motivo
+**Para** evitar que un pedido se quede sin atender.
 
 **Ejemplos de uso:**
-* 
+* El administrador del sistema recibe un pedido que no puede ser atendido por problemas con el stock y lo cancela.
 
-* 
+* El administrador del sistema recibe un pedido pero por problemas de personal es incapaz de atenderlo y lo cancela
 
 ***
 
