@@ -426,7 +426,21 @@
 
 ***
 
+## **HU25**
 
+**Funcionalidad:** El administrador de la web puede eliminar comentarios sobre paseos
+
+**Como** administrador de la web
+
+**Quiero** poder eliminar comentarios sobre los paseos
+
+**Para** evitar posible spam, bulos o comentarios ofensivos
+
+**Ejemplos de uso:**
+* El administrador entra a la web, entra en los comentarios sobre un paseo y se encuentra con un mensaje de spam, pulsa sobre eliminar comentario y este se elimina correctamente.
+
+* El administrador entra a la web, entra en los comentarios sobre un paseo, y no hay ningún comentario, por lo tanto no puede eliminar.
+***
 
 
 ## **[Plantilla de historias de usuario](https://imgur.com/MMzxu0c)**
