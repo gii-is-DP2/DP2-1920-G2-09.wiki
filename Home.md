@@ -392,6 +392,40 @@
 * El administrador entra a la web, hace clic en la sección de veterinario, pulsa el botón de añadir veterinario, rellena algunos datos del formulario, selecciona el botón de guardar y se le muestra un mensaje informando de que todos los datos son obligatorios para el registro.
 ***
 
+## **HU23**
+
+**Funcionalidad:** Un usuario de la web puede añadir comentarios sobre un paseo
+
+**Como** usuario de la web 
+
+**Quiero** poder añadir comentarios a un paseo
+
+**Para** expresar mi opinión sobre el paseo de una forma más amplia que con una valoración.
+
+**Ejemplos de uso:**
+* Un usuario selecciona un paseo, sale toda la información y en un recuadro escribe su opinión sobre el paseo, añade el comentario y este se muestra públicamente.
+
+* Un usuario selecciona un paseo, sale toda la información y en un recuadro escribe su opinión sobre el paseo, pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima.
+
+***
+
+## **HU24**
+
+**Funcionalidad:** Un usuario de la web puede añadir comentarios sobre un paseo como incidencia
+
+**Como** usuario de la web 
+
+**Quiero** poder añadir comentarios como incidencia sobre un paseo
+
+**Para** advertir al administrador del sistema de algún problema sobre el paseo
+
+**Ejemplos de uso:**
+* Un usuario experimenta un paseo, ocurre algo importante que desea comunicar para reevaluar la disponibilidad del paseo, añade el comentario y este se muestra públicamente.
+
+* Un usuario selecciona un paseo, sale toda la información y en un recuadro escribe su opinión sobre el paseo, pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima.
+
+***
+
 
 
 
