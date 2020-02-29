@@ -292,6 +292,109 @@
 * Un veterinario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima.
 
 ***
+
+## **HU17**
+
+**Funcionalidad:** Un usuario de la web puede ver la información de los pedidos que ha realizado
+
+**Como** usuario de la web 
+
+**Quiero** poder ver la información completa de los pedidos que he realizado en la web
+
+**Para** llevar un registro de los productos que compro
+
+**Ejemplos de uso:**
+* Un usuario entra a la web, selecciona la sección de pedidos, se le muestra los pedidos que ha realizado y hace clic sobre uno para ver los productos asociados al mismo.
+
+* Un usuario entra a la web, selecciona la sección de pedidos y no se muestra ningún pedido ya que no ha realizado ningún pedido aún en la web.
+
+***
+## **HU18**
+
+**Funcionalidad:** El administrador puede ver los pedidos que se han realizado en la clínica
+
+**Como** administrador de la web
+
+**Quiero** poder ver los pedidos que se han realizado a la clínica
+
+**Para** saber que productos tengo que preparar para el envío
+
+**Ejemplos de uso:**
+* El administrador entra a la web, selecciona la sección de pedidos y se le muestran todos los pedidos realizados a la clínica.
+
+* El administrador entra a la web, selecciona la sección de pedidos y no se le muestran ningún pedido ya que no se ha realizado ningún pedido a la clínica.
+
+***
+
+## **HU19**
+
+**Funcionalidad:** Un usuario de la web puede filtrar los productos por categoría
+
+**Como** usuario de la web
+
+**Quiero** poder filtrar los productos por su categoría
+
+**Para** encontrar más rápido el producto que busco
+
+**Ejemplos de uso:**
+* El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona una categoría para filtrar, hace clic en el botón de filtrar y se le muestran todos los productos que coincidan con la categoría seleccionada.
+
+* El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona una categoría para filtrar, hace clic en el botón de filtrar y no se le muestra ningún producto ya que no hay ninguno a la venta que cumpla con la categoría seleccionada.
+
+***
+
+## **HU20**
+
+**Funcionalidad:** El sistema debe poner como "no disponible" un producto sin stock
+
+**Como** administrador de la web
+
+**Quiero** que los productos que no tengan stock no estén disponibles para la compra
+
+**Para** evitar que los usuarios tengan la opción de comprarlos cuando no hay stock
+
+**Ejemplos de uso:**
+* El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona un producto sin stock, se le muestra la información completa y en lugar del botón de añadir al carrito aparece un mensaje informando de que el producto no está disponible.
+* El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona una categoría para filtrar, hace clic en el botón de filtrar y no se le muestra ningún producto ya que no hay ninguno a la venta que cumpla con la categoría seleccionada.
+
+***
+
+## **HU21**
+
+**Funcionalidad:** Un usuario puede registrarse en la web
+
+**Como** usuario de la web
+
+**Quiero** poder registrarme en la web de la clínica
+
+**Para** poder acceder y usar los servicios disponibles
+
+**Ejemplos de uso:**
+* El usuario entra a la web, hace clic sobre el botón de registro, introduce todos los datos en el formulario y se le crea una cuenta en el sistema.
+
+* El usuario entra a la web, hace clic sobre el botón de registro, introduce algunos datos en el formulario y se le muestra un mensaje informando de que todos los datos son obligatorios para el registro.
+
+***
+
+## **HU22**
+
+**Funcionalidad:** El administrador de la web puede añadir nuevos veterinarios
+
+**Como** administrador de la web
+
+**Quiero** poder añadir nuevos veterinarios al sistema
+
+**Para** que puedan iniciar sesión en la web y realizar sus tareas 
+
+**Ejemplos de uso:**
+* El administrador entra a la web, hace clic en la sección de veterinario, pulsa el botón de añadir veterinario, rellena todos los datos del formulario, selecciona el botón de guardar y la cuenta de veterinario se crea correctamente.
+
+* El administrador entra a la web, hace clic en la sección de veterinario, pulsa el botón de añadir veterinario, rellena algunos datos del formulario, selecciona el botón de guardar y se le muestra un mensaje informando de que todos los datos son obligatorios para el registro.
+***
+
+
+
+
 ## **[Plantilla de historias de usuario](https://imgur.com/MMzxu0c)**
 Cada historia de usuario debe contener ejemplos de uso/especificación y al menos un escenario positivo y negativo.
 Toda esta información se encuentra explicada en las diapositivas del Tema 2 de DP2.
