@@ -1,6 +1,6 @@
 # Wiki del grupo 9 de prácticas de la asignatura de DP2
 
-## **Entidades nuevas a añadir (provisionales)**
+## **Entidades nuevas a añadir**
 
 * Producto
 * Carrito de la compra
@@ -11,7 +11,7 @@
 
 ***
 
-## **Historias de usuario (provisionales)**
+## **Historias de usuario**
 ## **HU01**
 
 **Funcionalidad:** Un usuario de la web puede ver los productos disponibles.
@@ -410,23 +410,6 @@
 ***
 
 ## **HU24**
-
-**Funcionalidad:** Un usuario de la web puede añadir comentarios sobre un paseo como incidencia
-
-**Como** usuario de la web 
-
-**Quiero** poder añadir comentarios como incidencia sobre un paseo
-
-**Para** advertir al administrador del sistema de algún problema sobre el paseo
-
-**Ejemplos de uso:**
-* Un usuario experimenta un paseo, ocurre algo importante que desea comunicar para reevaluar la disponibilidad del paseo, añade el comentario y este se muestra públicamente.
-
-* Un usuario selecciona un paseo, sale toda la información y en un recuadro escribe su opinión sobre el paseo, pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima.
-
-***
-
-## **HU25**
 
 **Funcionalidad:** El administrador de la web puede eliminar comentarios sobre paseos
 
