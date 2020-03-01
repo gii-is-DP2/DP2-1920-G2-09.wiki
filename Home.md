@@ -187,7 +187,7 @@
 **Ejemplos de uso:**
 * El veterinario busca a un usuario y le adjunta a su perfil una receta con el tratamiento que debe seguir su mascota.
 
-* El veterinario busca ...
+* El veterinario busca a un usuario y no puede añadir la receta porque la mascota aún no ha sido añadida al sistema.
 
 ***
 
