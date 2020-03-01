@@ -9,6 +9,8 @@
 * Comentarios
 * Recetas
 
+Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos que todas las entidades que existen en el proyecto base también serán utilizadas en el desarrollo.
+
 ***
 
 ## **Historias de usuario**
