@@ -426,8 +426,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * El administrador entra a la web, entra en los comentarios sobre un paseo, y no hay ningún comentario, por lo tanto no puede eliminar.
 ***
+## Planificación y distribución de las historias de usuario en los distintos sprints
 
+![hu ORG](https://user-images.githubusercontent.com/56021961/75624223-ca9fd480-5bb2-11ea-9d71-865a49514509.png)
 
+***
 ## **[Plantilla de historias de usuario](https://imgur.com/MMzxu0c)**
 Cada historia de usuario debe contener ejemplos de uso/especificación y al menos un escenario positivo y negativo.
 Toda esta información se encuentra explicada en las diapositivas del Tema 2 de DP2.
