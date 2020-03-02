@@ -1,5 +1,8 @@
 # Wiki del grupo 9 de prácticas de la asignatura de DP2
 
+Este proyecto es una nueva versión del ya existente PetClinic, el cual es una aplicación para dar soporte a clinicas veterinarias u otros establecimientos dedicado a los animales.
+Las nuevas funcionalidades que vamos a añadir permitirá a los usuarios disponer de las recetas que el veterinario le mande a su mascota para poder consultarla si tiene alguna duda con las tomas. Tambien podrá ojear el catálogo de productos (los cuales podran ser valorados y comentados por los usuarios) disponibles en la tienda, asi como realizar un pedido. La funcion más novedosa y util para los usuarios es la sección "paseos". Si los clientes no tienen tiempo de pasear a su mascota, puede consultar los paseos disponibles y escoger el que más se adapte a sus necesidades.
+
 ## **Entidades nuevas a añadir**
 
 * Producto
