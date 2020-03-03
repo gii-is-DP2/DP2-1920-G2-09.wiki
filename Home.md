@@ -51,9 +51,9 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Para** decidir si cumple con mis necesidades y debo comprarlo
 
 **Ejemplos de uso:**
-* **Positivo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado y se le expone la información completa del mismo.
+* **Positivo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado y se le expone la información completa del mismo así como un comentario destacado realizado por un veterinario.
 
-* **Positivo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el artículo de pelota para gatos y se le expone la información completa del mismo.
+* **Positivo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el artículo de pelota para gatos y se le expone la información completa del mismo así como un comentario destacado realizado por un veterinario.
 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado y el stock que aparece en esta vista no se corresponde con el que se mostraba en la vista anterior porque otro usuario lo ha comprado en ese intervalo de tiempo.
 
