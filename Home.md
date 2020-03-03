@@ -140,7 +140,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos de uso:**
 * **Positivo:** Un usuario selecciona el producto que ha comprado, sale la información completa y añade una valoración positiva.
 
+* **Positivo:** Un usuario selecciona el producto que ha comprado, sale la información completa y añade una valoración positiva junto con un comentario.
+
 * **Positivo:** Un usuario selecciona el producto "Pienso Royal Canin" que ha comprado, sale la información completa y añade una valoración positiva.
+
+* **Positivo:** Un usuario selecciona el producto "Pienso Royal Canin" que ha comprado, sale la información completa y añade una valoración positiva junto con el comentario;"A mi mascota le encanta esta marca de pienso".
 
 * **Negativo:** Un usuario selecciona el producto deseado, sale la información completa, inserta en la valoración un valor superior a los permitidos y no se permite añadir la valoración.
 
@@ -161,7 +165,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos de uso:**
 * **Positivo:** Un usuario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, añade el comentario y este se muestra públicamente.
 
+* **Positivo:** Un usuario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, añade el comentario junto con una valoración y este se muestra públicamente.
+
 * **Positivo:** Un usuario selecciona el producto "Pienso Ultima", sale toda la información y en un recuadro escribe su opinión sobre la mejoría de su mascota desde que toma dicho producto, añade el comentario y este se muestra públicamente.
+
+* **Positivo:** Un usuario selecciona el producto "Pienso Ultima", sale toda la información y en un recuadro escribe su opinión sobre la mejoría de su mascota desde que toma dicho producto, añade el comentario y una valoracion de 5 puntos sobre 5 y este se muestra públicamente.
 
 * **Negativo:** Un usuario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima.
 
