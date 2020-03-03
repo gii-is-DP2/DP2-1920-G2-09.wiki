@@ -192,26 +192,21 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ## **HU09**
 
-**Funcionalidad:** El administrador del sistema puede gestionar los productos que vende la clínica
+**Funcionalidad:** El administrador del sistema puede añadir los productos que vende la clínica
 
 **Como** administrador del sistema
 
-**Quiero** poder añadir, actualizar y quitar de la venta los productos que ofrece clínica
+**Quiero** poder añadir los productos que ofrece clínica
 
-**Para** mostrar a los clientes los productos disponibles y no mostrar los que dejan de estar en venta
-
+**Para** mostrar a los clientes los productos disponibles 
 **Ejemplos de uso:**
-* El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto", rellena la información al completo, hace clic en el botón de añadir y el producto se muestra correctamente a los usuarios.
+* **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto", rellena la información al completo, hace clic en el botón de añadir y el producto se muestra correctamente a los usuarios.
 
-*  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto",rellena parte de la información requerida, hace clic en el botón de añadir y se le muestra un mensaje informando de que toda la información debe ser rellenada en el formulario.
+* **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto", rellena la información al completo, hace clic en el botón de añadir y el producto "Jaula para Loros" se muestra correctamente a los usuarios.
 
-*  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto",rellena el precio unitario con un valor negativo o igual a cero, hace clic en el botón de añadir y se le muestra un mensaje informando de que el precio del producto debe ser mayor que cero.
+* **Negativo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto",rellena parte de la información requerida, hace clic en el botón de añadir y se le muestra un mensaje informando de que toda la información debe ser rellenada en el formulario.
 
-*   El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto que desea actualizar, cambia los campos deseados, pulsa sobre el botón de actualizar y el producto con la información actualizada se muestra correctamente a los usuarios.
-
-* El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto que desea actualizar, deja vacío algún campo del formulario, pulsa sobre el botón de actualizar y se le muestra un mensaje informando de que toda la información debe ser rellenada en el formulario.
-
-* El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto que desea actualizar, selecciona la opción de "quitar de la venta", pulsa el botón de actualizar y el producto no se muestra a los usuarios de la web.
+* **Negativo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto",rellena el precio unitario con un valor negativo o igual a cero, hace clic en el botón de añadir y se le muestra un mensaje informando de que el precio del producto debe ser mayor que cero.
 
 ***
 
@@ -516,6 +511,29 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** El administrador entra a la web, entra en los comentarios sobre un paseo, y no hay ningún comentario, por lo tanto no puede eliminar.
 
 * **Negativo:** El administrador entra a la web, entra en los comentarios sobre el paseo por Bami, y no hay ningún comentario, por lo tanto no puede eliminar.
+***
+## **HU25**
+
+**Funcionalidad:** El administrador del sistema puede actualizar los productos que vende la clínica
+
+**Como** administrador del sistema
+
+**Quiero** poder actualizar los productos que ofrece clínica
+
+**Para** mostrar a los clientes los productos disponibles actualizados de la clínica
+**Ejemplos de uso:**
+
+* **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto que desea actualizar, cambia los campos deseados, pulsa sobre el botón de actualizar y el producto con la información actualizada se muestra correctamente a los usuarios.
+
+* **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto "colonia para perros", cambia el stock a 10 unidades, pulsa sobre el botón de actualizar y el producto con la información actualizada se muestra correctamente a los usuarios.
+
+* **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto que desea actualizar, selecciona la opción de "quitar de la venta", pulsa el botón de actualizar y el producto no se muestra a los usuarios de la web.
+
+* **Negativo:** El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto que desea actualizar, deja vacío algún campo del formulario, pulsa sobre el botón de actualizar y se le muestra un mensaje informando de que toda la información debe ser rellenada en el formulario.
+
+* **Negativo:** El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto "colonia para perros", deja vacío el campo de Stock, pulsa sobre el botón de actualizar y se le muestra un mensaje informando de que toda la información debe ser rellenada en el formulario.
+
+
 ***
 ## Planificación y distribución de las historias de usuario en los distintos sprints
 
