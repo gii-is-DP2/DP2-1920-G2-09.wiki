@@ -19,7 +19,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 ***
 
 ## **Historias de usuario**
-## **HU01**
+## **[HU01](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/1)**
 
 **Funcionalidad:** Un usuario de la web puede ver los productos disponibles.
 
