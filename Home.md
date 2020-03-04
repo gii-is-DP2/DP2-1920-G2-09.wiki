@@ -39,7 +39,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos de limpieza de mascotas y no se le muestra ningún producto porque no hay ningún producto añadido al sistema relacionado con lo anteriormente dicho.
 
 ***
-## **HU02**
+## **[HU02](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/2)**
 
 **Funcionalidad:** Un usuario de la web puede ver la información completa de un producto
 
@@ -60,7 +60,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU03**
+## **[HU03](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/3)**
 
 **Funcionalidad:** Un usuario de la web puede añadir un producto a su carrito de la compra
 
@@ -81,7 +81,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU04**
+## **[HU04](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/4)**
 
 **Funcionalidad:** Un usuario de la web puede gestionar un producto en su carrito de la compra
 
@@ -102,7 +102,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU05**
+## **[HU05](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/5)**
 
 **Funcionalidad:** Un usuario de la web puede hacer un pedido 
 
@@ -126,7 +126,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU06**
+## **[HU06](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/6)**
 
 **Funcionalidad:** Un usuario de la web puede valorar un producto
 
@@ -151,7 +151,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU07**
+## **[HU07](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/7)**
 
 **Funcionalidad:** Un usuario de la web puede añadir comentarios
 
@@ -176,7 +176,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU08**
+## **[HU08](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/8)**
 
 **Funcionalidad:** El administrador de la web puede gestionar los comentarios
 
@@ -197,7 +197,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU09**
+## **[HU09](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/9)**
 
 **Funcionalidad:** El administrador del sistema puede añadir los productos que vende la clínica
 
@@ -217,7 +217,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU10**
+## **[HU10](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/10)**
 
 **Funcionalidad:** El veterinario puede introducir una receta a un usuario
 
@@ -238,7 +238,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU11**
+## **[HU11](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/11)**
 
 **Funcionalidad:** El usuario puede ver el histórico de sus recetas
 
@@ -259,7 +259,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU12**
+## **[HU12](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/12)**
 
 **Funcionalidad:** El administrador del sistema puede cancelar un pedido
 
@@ -280,7 +280,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU13**
+## **[HU13](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/13)**
 
 **Funcionalidad:** El administrador puede añadir un paseo
 
@@ -301,7 +301,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU14**
+## **[HU14](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/14)**
 
 **Funcionalidad:** El administrador puede actualizar los paseos
 
@@ -322,7 +322,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU15**
+## **[HU15](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/15)**
 
 **Funcionalidad:** El usuario puede ver los paseos disponibles
 
@@ -342,7 +342,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** El usuario selecciona la sección de paseos y no le aparece ninguno porque no hay paseos recomendados cerca de la zona en la que vive.
 ***
 
-## **HU16**
+## **[HU16](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/16)**
 
 **Funcionalidad:** Un veterinario puede añadir una valoración prioritaria a un producto
 
@@ -363,7 +363,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU17**
+## **[HU17](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/17)**
 
 **Funcionalidad:** Un usuario de la web puede ver la información de los pedidos que ha realizado
 
@@ -382,7 +382,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 
 ***
-## **HU18**
+## **[HU18](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/18)**
 
 **Funcionalidad:** El administrador puede ver los pedidos que se han realizado en la clínica
 
@@ -400,7 +400,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU19**
+## **[HU19](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/19)**
 
 **Funcionalidad:** Un usuario de la web puede filtrar los productos por categoría
 
@@ -421,7 +421,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU20**
+## **[HU20](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/20)**
 
 **Funcionalidad:** El sistema debe poner como "no disponible" un producto sin stock
 
@@ -442,7 +442,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU21**
+## **[HU21](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/21)**
 
 **Funcionalidad:** Un usuario puede registrarse en la web
 
@@ -463,7 +463,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU22**
+## **[HU22](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/22)**
 
 **Funcionalidad:** El administrador de la web puede añadir nuevos veterinarios
 
@@ -479,7 +479,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** El administrador entra a la web, hace clic en la sección de veterinario, pulsa el botón de añadir veterinario, rellena algunos datos del formulario, selecciona el botón de guardar y se le muestra un mensaje informando de que todos los datos son obligatorios para el registro.
 ***
 
-## **HU23**
+## **[HU23](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/23)**
 
 **Funcionalidad:** Un usuario de la web puede añadir comentarios sobre un paseo
 
@@ -500,7 +500,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 ***
 
-## **HU24**
+## **[HU24](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/24)**
 
 **Funcionalidad:** El administrador de la web puede eliminar comentarios sobre paseos
 
@@ -519,7 +519,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El administrador entra a la web, entra en los comentarios sobre el paseo por Bami, y no hay ningún comentario, por lo tanto no puede eliminar.
 ***
-## **HU25**
+## **[HU25](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/25)**
 
 **Funcionalidad:** El administrador del sistema puede actualizar los productos que vende la clínica
 
