@@ -545,7 +545,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 ***
 ## Planificación y distribución de las historias de usuario en los distintos sprints
 
-![hu ORG](https://user-images.githubusercontent.com/56021961/75624223-ca9fd480-5bb2-11ea-9d71-865a49514509.png)
+![hu ORG](https://user-images.githubusercontent.com/56021961/75906979-d952e980-5e47-11ea-8ca7-d4af39b4e699.png)
 
 ***
 ## **[Plantilla de historias de usuario](https://imgur.com/MMzxu0c)**
