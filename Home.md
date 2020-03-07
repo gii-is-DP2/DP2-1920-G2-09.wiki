@@ -117,11 +117,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Positivo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, completa datos como la dirección de envío, el número de telefono, algúna instrucción adicional... y el pedido se completa correctamente.
 
-**Negativo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, pero el producto que había seleccionado se ha quedado sin stock en lo que él ha tardado en hacer el pedido.
+* **Negativo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, pero el producto que había seleccionado se ha quedado sin stock en lo que él ha tardado en hacer el pedido.
 
-**Negativo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, pero el "juguete para gato" que había seleccionado se ha quedado sin stock en lo que él ha tardado en hacer el pedido.
+* **Negativo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, pero el "juguete para gato" que había seleccionado se ha quedado sin stock en lo que él ha tardado en hacer el pedido.
 
-**Negativo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, pero no ha completado los datos de su tarjeta de crédito y no puede finalizar la compra.
+* **Negativo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, pero no ha completado los datos de su tarjeta de crédito y no puede finalizar la compra.
 
 
 ***
