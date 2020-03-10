@@ -38,6 +38,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos de limpieza de mascotas y no se le muestra ningún producto porque no hay ningún producto añadido al sistema relacionado con lo anteriormente dicho.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 ## **[HU02](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/2)**
 
@@ -57,6 +62,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado y el stock que aparece en esta vista no se corresponde con el que se mostraba en la vista anterior porque otro usuario lo ha comprado en ese intervalo de tiempo.
 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto de gel para caballos y el stock que aparece en esta vista no se corresponde con el que se mostraba en la vista anterior porque otro usuario lo ha comprado en ese intervalo de tiempo.
+
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 ***
 
@@ -79,6 +89,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto "jaula para agapornis", elige 5 unidades de dicho producto, hace clic en el botón de añadir al carrito y el producto no se añade porque el stock disponible en ese momento de dicho producto es de 2 unidades.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU04](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/4)**
@@ -99,6 +114,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** Un usuario entra a la web, selecciona su carrito, se le muestra los productos almacenados en esta sección, selecciona el producto deseado, elige la nueva cantidad de unidades que desea, hace clic en el botón de guardar y el producto no se modifica porque la cantidad seleccionada es superior al stock disponible.
 
 * **Negativo:** Un usuario entra a la web, selecciona su carrito, se le muestra los productos almacenados en esta sección durante su compra actual, selecciona el producto "comida premium para gatos", aumenta la cantidad de dicho producto en 5 unidades, hace clic en el botón de guardar y el producto no se modifica porque el stock disponible en ese momento es de 2 unidades.
+
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 ***
 
@@ -123,6 +143,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, pero no ha completado los datos de su tarjeta de crédito y no puede finalizar la compra.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 ***
 
@@ -149,6 +173,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** Un usuario selecciona el producto "Arenero Negro", sale la información completa, inserta una valoración de 10 puntos y no se permite añadir la valoración, ya que la máxima valoración posible es de 5.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU07](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/7)**
@@ -174,6 +203,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** Un usuario selecciona el producto "Correa con GPS", sale toda la información y en un recuadro escribe su opinión sobre dicha correa, pero no le permite añadir el comentario ya que el comentario es "Buena Correa", y este tiene que tener una longitud mínima.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU08](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/8)**
@@ -195,6 +229,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El administrador selecciona el producto "Pienso de Caballo", sale toda la información, incluidos los comentarios. Elimina el comentario "Mi caballo no anda bien desde que tomó este pienso". El usuario que lo había escrito realiza otro comentario indicando su descontento por la censura recibida.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU09](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/9)**
@@ -214,6 +253,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto",rellena parte de la información requerida, hace clic en el botón de añadir y se le muestra un mensaje informando de que toda la información debe ser rellenada en el formulario.
 
 * **Negativo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto",rellena el precio unitario con un valor negativo o igual a cero, hace clic en el botón de añadir y se le muestra un mensaje informando de que el precio del producto debe ser mayor que cero.
+
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 ***
 
@@ -236,6 +280,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El veterinario busca a Pedro Molina y no puede añadir la receta porque su gato aún no ha sido añadido al sistema.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU11](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/11)**
@@ -256,6 +305,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** El usuario selecciona la sección de todas las recetas y no le aparece ninguna porque nunca ha tenido recetas.
 
 * **Negativo:** El usuario selecciona la sección de todas las recetas y no le aparece ninguna porque nunca ha tenido recetas ninguna de sus mascotas.
+
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 ***
 
@@ -278,6 +332,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El administrador del sistema recibe un pedido de de 10 "Juguetes para loros " pero la persona encargada de preparar dicho pedido es incapaz de atenderlo y lo cancela.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU13](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/13)**
@@ -298,6 +357,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** El administrador descubre una ruta idónea para pasear a las mascotas, sin embargo, dada la naturaleza de la misma, no es posible añadirla.
 
 * **Negativo:** El administrador descubre una ruta idónea para pasear a las mascotas por Sevilla Este, sin embargo, dada la proximidad a Autovías, no es posible añadirla.
+
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 ***
 
@@ -320,6 +384,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El administrador descubre que el paseo por Reina Mercedes ya no puede realizarse y, por tanto, lo elimina.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU15](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/15)**
@@ -340,6 +409,12 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** El usuario selecciona la sección de paseos y no le aparece ninguno porque no hay paseos recomendados.
 
 * **Negativo:** El usuario selecciona la sección de paseos y no le aparece ninguno porque no hay paseos recomendados cerca de la zona en la que vive.
+
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU16](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/16)**
@@ -361,6 +436,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** Un veterinario selecciona "comedero para loros", sale toda la información y en un recuadro escribe su opinión sobre el producto,"muy amplio", pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima de 10 caracteres.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU17](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/17)**
@@ -380,8 +460,13 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de pedidos y no se muestra ningún pedido ya que no ha realizado ningún pedido aún en la web.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 ***
+
 ## **[HU18](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/18)**
 
 **Funcionalidad:** El administrador puede ver los pedidos que se han realizado en la clínica
@@ -397,6 +482,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El administrador entra a la web, selecciona la sección de pedidos y no se le muestran ningún pedido ya que no se ha realizado ningún pedido a la clínica.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 ***
 
@@ -419,6 +508,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona una categoría de animales exóticos, hace clic en el botón de filtrar y no se le muestra ningún producto ya que no hay ninguno a la venta que cumpla con la categoría seleccionada.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU20](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/20)**
@@ -439,6 +533,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona una categoría para filtrar, hace clic en el botón de filtrar y no se le muestra ningún producto ya que no hay ninguno a la venta que cumpla con la categoría seleccionada.
 
 * **Negativo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona la categoría de "productos para gatos", hace clic en el botón de filtrar y no se le muestra ningún producto de gatos ya que no hay ninguno a la venta que cumpla con la categoría seleccionada.
+
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 ***
 
@@ -461,6 +560,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El usuario entra a la web, hace clic sobre el botón de registro, introduce todos los datos del formulario menos su correo electrónico y se le muestra un mensaje informando de que todos los datos son obligatorios para el registro.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU22](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/22)**
@@ -477,6 +581,12 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Positivo:** El administrador entra a la web, hace clic en la sección de veterinario, pulsa el botón de añadir veterinario, rellena todos los datos del formulario, selecciona el botón de guardar y la cuenta de veterinario se crea correctamente.
 
 * **Negativo:** El administrador entra a la web, hace clic en la sección de veterinario, pulsa el botón de añadir veterinario, rellena algunos datos del formulario, selecciona el botón de guardar y se le muestra un mensaje informando de que todos los datos son obligatorios para el registro.
+
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU23](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/23)**
@@ -498,6 +608,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** Un usuario selecciona el paseo por Santa Justa, sale toda la información y en un recuadro escribe;"Buen Paseo", pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima de 24 caracteres.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
 
 ## **[HU24](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/24)**
@@ -518,7 +633,14 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** El administrador entra a la web, entra en los comentarios sobre un paseo, y no hay ningún comentario, por lo tanto no puede eliminar.
 
 * **Negativo:** El administrador entra a la web, entra en los comentarios sobre el paseo por Bami, y no hay ningún comentario, por lo tanto no puede eliminar.
+
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 ***
+
 ## **[HU25](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/25)**
 
 **Funcionalidad:** El administrador del sistema puede actualizar los productos que vende la clínica
@@ -540,8 +662,13 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto "colonia para perros", deja vacío el campo de Stock, pulsa sobre el botón de actualizar y se le muestra un mensaje informando de que toda la información debe ser rellenada en el formulario.
 
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 ***
+
 ## Planificación y distribución de las historias de usuario en los distintos sprints
 
 ![hu ORG](https://user-images.githubusercontent.com/56021961/75906979-d952e980-5e47-11ea-8ca7-d4af39b4e699.png)
