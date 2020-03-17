@@ -111,10 +111,15 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Positivo:** Un usuario entra a la web, selecciona su carrito, se le muestra los productos almacenados en esta sección durante su compra actual, selecciona el producto "trasportín de loros", modifica la cantidad a 3 unidades, hace clic en el botón de guardar y el producto se modifica.
 
-| Entrada | Salida  |
-| :-----: | :-----: |
-| Product "Trasportín de loros" | Product "Trasportín de loros" |
-|    3    |    3    |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Trasportín de loros"       |        "Trasportín de loros"       |
+| description | Maleta para el transporte de loros | Maleta para el transporte de loros |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                 0                  |                  3                 |
+|  unitPrice  |              100.00                |               100.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
 
 * **Negativo:** Un usuario entra a la web, selecciona su carrito, se le muestra los productos almacenados en esta sección, selecciona el producto deseado, elige la nueva cantidad de unidades que desea, hace clic en el botón de guardar y el producto no se modifica porque la cantidad seleccionada es superior al stock disponible.
 
