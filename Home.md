@@ -29,12 +29,18 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** ver que productos puedo comprar en la web
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** Un usuario entra a la web, selecciona la sección de productos y se le muestra los productos que ofrece la clínica junto con la información de los mismos.
 
+* **Negativo:** Un usuario entra a la web, selecciona la sección de productos y no se le muestra ningún producto porque no hay ningún producto añadido al sistema.
+
+**Ejemplos particulares de uso:**
 * **Positivo:** Un usuario entra a la web, selecciona la sección de productos de perros y se le muestra los productos que ofrece la clínica relacionado con los perros junto con la información de los mismos.
 
-* **Negativo:** Un usuario entra a la web, selecciona la sección de productos y no se le muestra ningún producto porque no hay ningún producto añadido al sistema.
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos de limpieza de mascotas y no se le muestra ningún producto porque no hay ningún producto añadido al sistema relacionado con lo anteriormente dicho.
 
@@ -54,12 +60,18 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** decidir si cumple con mis necesidades y debo comprarlo
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado y se le expone la información completa del mismo así como un comentario destacado realizado por un veterinario.
 
+* **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado y el stock que aparece en esta vista no se corresponde con el que se mostraba en la vista anterior porque otro usuario lo ha comprado en ese intervalo de tiempo.
+
+**Ejemplos particulares de uso:**
 * **Positivo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el artículo de pelota para gatos y se le expone la información completa del mismo así como un comentario destacado realizado por un veterinario.
 
-* **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado y el stock que aparece en esta vista no se corresponde con el que se mostraba en la vista anterior porque otro usuario lo ha comprado en ese intervalo de tiempo.
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto de gel para caballos y el stock que aparece en esta vista no se corresponde con el que se mostraba en la vista anterior porque otro usuario lo ha comprado en ese intervalo de tiempo.
 
@@ -80,19 +92,43 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** tenerlo guardado en esa sección y comprarlo posteriormente
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado, elige la cantidad de unidades que desea, hace clic en el botón de añadir al carrito y el producto se añade.
-
-* **Positivo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona un cepillo para perros, elige 3 unidades de este producto, hace clic en el botón de añadir al carrito y el producto se añade.
 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado, elige la cantidad de unidades que desea, hace clic en el botón de añadir al carrito y el producto no se añade porque la cantidad seleccionada es superior al stock disponible.
 
+**Ejemplos particulares de uso:**
+* **Positivo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona un cepillo para perros, elige 3 unidades de este producto, hace clic en el botón de añadir al carrito y el producto se añade.
+
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Cepillo para perros"       |        "Cepillo para perros"       |
+| description | Cepillo para perros de pelo largo  | Cepillo para perros de pelo largo  |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                10                  |                  7                 |
+|  unitPrice  |               15.00                |                15.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
+|   Pedido    |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|  available  |               True                 |                True                |
+
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto "jaula para agapornis", elige 5 unidades de dicho producto, hace clic en el botón de añadir al carrito y el producto no se añade porque el stock disponible en ese momento de dicho producto es de 2 unidades.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |       "Jaula para agapornis"       |       "Jaula para agapornis"       |
+| description |Jaula perfecta para tener agapornis |Jaula perfecta para tener agapornis |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                 2                  |                  2                 |
+|  unitPrice  |              150.00                |               150.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
+|   Pedido    |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|             |                                    |                                    |
 
 ***
 
@@ -106,9 +142,12 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** modificar lo guardado en esa sección y comprarlo posteriormente, o no
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** Un usuario entra a la web, selecciona su carrito, se le muestra los productos almacenados en esta sección, selecciona el producto deseado, elige la  nueva cantidad de unidades que desea, hace clic en el botón de guardar y el producto se modifica.
 
+* **Negativo:** Un usuario entra a la web, selecciona su carrito, se le muestra los productos almacenados en esta sección, selecciona el producto deseado, elige la nueva cantidad de unidades que desea, hace clic en el botón de guardar y el producto no se modifica porque la cantidad seleccionada es superior al stock disponible.
+
+**Ejemplos particulares de uso:**
 * **Positivo:** Un usuario entra a la web, selecciona su carrito, se le muestra los productos almacenados en esta sección durante su compra actual, selecciona el producto "trasportín de loros", modifica la cantidad a 3 unidades, hace clic en el botón de guardar y el producto se modifica.
 
 |   Product   |              Entrada               |               Salida               |
@@ -121,9 +160,17 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 |  category   |               Pets                 |                Pets                |
 |  available  |               True                 |                True                |
 
-* **Negativo:** Un usuario entra a la web, selecciona su carrito, se le muestra los productos almacenados en esta sección, selecciona el producto deseado, elige la nueva cantidad de unidades que desea, hace clic en el botón de guardar y el producto no se modifica porque la cantidad seleccionada es superior al stock disponible.
-
 * **Negativo:** Un usuario entra a la web, selecciona su carrito, se le muestra los productos almacenados en esta sección durante su compra actual, selecciona el producto "comida premium para gatos", aumenta la cantidad de dicho producto en 5 unidades, hace clic en el botón de guardar y el producto no se modifica porque el stock disponible en ese momento es de 2 unidades.
+
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |    "Comida premium para gatos"     |    "Comida premium para gatos"     |
+| description |      Excelente comida de gato      |      Excelente comida de gato      |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                 2                  |                  2                 |
+|  unitPrice  |               20.00                |                20.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
 
 ***
 
@@ -137,14 +184,25 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** completar la compra online
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, completa los datos de envío y el pedido se completa correctamente.
-
-* **Positivo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, completa datos como la dirección de envío, el número de telefono, algúna instrucción adicional... y el pedido se completa correctamente.
 
 * **Negativo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, pero el producto que había seleccionado se ha quedado sin stock en lo que él ha tardado en hacer el pedido.
 
+**Ejemplos particulares de uso:**
+* **Positivo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, completa datos como la dirección de envío, el número de telefono, algúna instrucción adicional... y el pedido se completa correctamente.
+
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
+
 * **Negativo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, pero el "juguete para gato" que había seleccionado se ha quedado sin stock en lo que él ha tardado en hacer el pedido.
+
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 * **Negativo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, pero no ha completado los datos de su tarjeta de crédito y no puede finalizar la compra.
 
@@ -165,16 +223,27 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** que otros usuarios vean qué productos son mejores y expresar mi opinión sobre el producto
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** Un usuario selecciona el producto que ha comprado, sale la información completa y añade una valoración positiva.
 
 * **Positivo:** Un usuario selecciona el producto que ha comprado, sale la información completa y añade una valoración positiva junto con un comentario.
 
+* **Negativo:** Un usuario selecciona el producto deseado, sale la información completa, inserta en la valoración un valor superior a los permitidos y no se permite añadir la valoración.
+
+**Ejemplos particulares de uso:**
 * **Positivo:** Un usuario selecciona el producto "Pienso Royal Canin" que ha comprado, sale la información completa y añade una valoración positiva.
+
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 * **Positivo:** Un usuario selecciona el producto "Pienso Royal Canin" que ha comprado, sale la información completa y añade una valoración positiva junto con el comentario;"A mi mascota le encanta esta marca de pienso".
 
-* **Negativo:** Un usuario selecciona el producto deseado, sale la información completa, inserta en la valoración un valor superior a los permitidos y no se permite añadir la valoración.
+|Entrada|Salida|
+|:-----:|:----:|
+|       |      |
+|       |      |
 
 * **Negativo:** Un usuario selecciona el producto "Arenero Negro", sale la información completa, inserta una valoración de 10 puntos y no se permite añadir la valoración, ya que la máxima valoración posible es de 5.
 
