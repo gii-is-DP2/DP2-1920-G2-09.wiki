@@ -37,17 +37,17 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** Un usuario entra a la web, selecciona la sección de productos de perros y se le muestra los productos que ofrece la clínica relacionado con los perros junto con la información de los mismos.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos de limpieza de mascotas y no se le muestra ningún producto porque no hay ningún producto añadido al sistema relacionado con lo anteriormente dicho.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 ## **[HU02](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/2)**
@@ -68,18 +68,17 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el artículo de pelota para gatos y se le expone la información completa del mismo así como un comentario destacado realizado por un veterinario.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto de gel para caballos y el stock que aparece en esta vista no se corresponde con el que se mostraba en la vista anterior porque otro usuario lo ha comprado en ese intervalo de tiempo.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
-
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 ***
 
 ## **[HU03](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/3)**
@@ -192,24 +191,24 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, completa datos como la dirección de envío, el número de telefono, algúna instrucción adicional... y el pedido se completa correctamente.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Negativo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, pero el "juguete para gato" que había seleccionado se ha quedado sin stock en lo que él ha tardado en hacer el pedido.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Negativo:** Un usuario entra a su carrito, selecciona la opción de hacer pedido, pero no ha completado los datos de su tarjeta de crédito y no puede finalizar la compra.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -233,24 +232,24 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** Un usuario selecciona el producto "Pienso Royal Canin" que ha comprado, sale la información completa y añade una valoración positiva.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Positivo:** Un usuario selecciona el producto "Pienso Royal Canin" que ha comprado, sale la información completa y añade una valoración positiva junto con el comentario;"A mi mascota le encanta esta marca de pienso".
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Negativo:** Un usuario selecciona el producto "Arenero Negro", sale la información completa, inserta una valoración de 10 puntos y no se permite añadir la valoración, ya que la máxima valoración posible es de 5.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -264,23 +263,34 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** expresar mi opinión sobre el producto de una forma más amplia que con una valoración.
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** Un usuario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, añade el comentario y este se muestra públicamente.
 
 * **Positivo:** Un usuario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, añade el comentario junto con una valoración y este se muestra públicamente.
 
+* **Negativo:** Un usuario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima.
+
+**Ejemplos particulares de uso:**
 * **Positivo:** Un usuario selecciona el producto "Pienso Ultima", sale toda la información y en un recuadro escribe su opinión sobre la mejoría de su mascota desde que toma dicho producto, añade el comentario y este se muestra públicamente.
+
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Positivo:** Un usuario selecciona el producto "Pienso Ultima", sale toda la información y en un recuadro escribe su opinión sobre la mejoría de su mascota desde que toma dicho producto, añade el comentario y una valoracion de 5 puntos sobre 5 y este se muestra públicamente.
 
-* **Negativo:** Un usuario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima.
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Negativo:** Un usuario selecciona el producto "Correa con GPS", sale toda la información y en un recuadro escribe su opinión sobre dicha correa, pero no le permite añadir el comentario ya que el comentario es "Buena Correa", y este tiene que tener una longitud mínima.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -294,7 +304,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** moderar posibles debates que tengan lugar sobre un producto.
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El administrador selecciona un producto, sale toda la información, incluidos los comentarios. Observa que uno de ellos es SPAM y lo suprime.
 
 * **Positivo:** El administrador selecciona el producto "Cama de Mascota Grande", sale toda la información, incluidos los comentarios. Observa que uno de ellos es "Seguidme @carlos.cruz1", lo considera SPAM y lo suprime.
@@ -303,10 +313,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El administrador selecciona el producto "Pienso de Caballo", sale toda la información, incluidos los comentarios. Elimina el comentario "Mi caballo no anda bien desde que tomó este pienso". El usuario que lo había escrito realiza otro comentario indicando su descontento por la censura recibida.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -319,7 +329,8 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Quiero** poder añadir los productos que ofrece clínica
 
 **Para** mostrar a los clientes los productos disponibles 
-**Ejemplos de uso:**
+
+**Ejemplos generales de uso:**
 * **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto", rellena la información al completo, hace clic en el botón de añadir y el producto se muestra correctamente a los usuarios.
 
 * **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto", rellena la información al completo, hace clic en el botón de añadir y el producto "Jaula para Loros" se muestra correctamente a los usuarios.
@@ -328,10 +339,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto",rellena el precio unitario con un valor negativo o igual a cero, hace clic en el botón de añadir y se le muestra un mensaje informando de que el precio del producto debe ser mayor que cero.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -345,7 +356,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** que la tenga siempre accesible.
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El veterinario busca a un usuario y le adjunta a su perfil una receta con el tratamiento que debe seguir su mascota.
 
 * **Positivo:** El veterinario busca a Pedro Molina y le adjunta a su perfil una receta con el tratamiento que debe seguir su Gato.
@@ -354,10 +365,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El veterinario busca a Pedro Molina y no puede añadir la receta porque su gato aún no ha sido añadido al sistema.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -371,7 +382,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** conocer las veces que mi mascota ha estado enferma y la evolución que ha ido teniendo.
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El usuario selecciona la sección de todas las recetas y observa una lista donde se muestran todas las recetas que ha tenido en algún momento.
 
 * **Positivo:** El usuario selecciona la sección de todas las recetas y observa una lista donde se muestran las 5 recetas que ha tenido cualquiera de sus mascotas.
@@ -380,10 +391,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El usuario selecciona la sección de todas las recetas y no le aparece ninguna porque nunca ha tenido recetas ninguna de sus mascotas.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -397,7 +408,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** evitar que un pedido se quede sin atender.
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El administrador del sistema recibe un pedido que no puede ser atendido por problemas con el stock y lo cancela.
 
 * **Positivo:** El administrador del sistema recibe un pedido de 10 "Juguetes para loros " que no puede ser atendido porque la cantidad del stock actual es de 9 y lo cancela.
@@ -406,10 +417,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El administrador del sistema recibe un pedido de de 10 "Juguetes para loros " pero la persona encargada de preparar dicho pedido es incapaz de atenderlo y lo cancela.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -423,7 +434,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** recomendar diferentes rutas a los usuarios por donde pasear a sus mascotas.
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El administrador descubre una ruta idónea para pasear a las mascotas y la añade a la web.
 
 * **Positivo:** El administrador descubre una ruta por Triana para pasear a los perros  y la añade a la web.
@@ -432,10 +443,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El administrador descubre una ruta idónea para pasear a las mascotas por Sevilla Este, sin embargo, dada la proximidad a Autovías, no es posible añadirla.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -449,7 +460,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** que recomendar siempre las mejores rutas a los usuarios por donde pasear a sus mascotas.
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El administrador descubre que uno de los paseos puede mejorar, lo selecciona y lo edita para hacer una ruta mejor.
 
 * **Positivo:** El administrador descubre que el paseo por Triana puede mejorar al añadir un desvío en la tercera calle, lo selecciona y lo edita para hacer una ruta mejor.
@@ -458,10 +469,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El administrador descubre que el paseo por Reina Mercedes ya no puede realizarse y, por tanto, lo elimina.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -475,7 +486,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** conocer las mejores rutas para pasear a mi mascota
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El usuario selecciona la sección de paseos y observa una lista donde se muestran todas los paseos recomendados.
 
 * **Positivo:** El usuario selecciona la sección de paseos y observa una lista donde se muestran todas los paseos recomendados por la zona en la que vive.
@@ -484,10 +495,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El usuario selecciona la sección de paseos y no le aparece ninguno porque no hay paseos recomendados cerca de la zona en la que vive.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -501,7 +512,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** dar a conocer mi visión como experto
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** Un veterinario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, añade el comentario y este se muestra de forma destaca y con mayor prioridad sobre los demás comentarios.
 
 * **Positivo:** Un veterinario selecciona "comedero para loros", sale toda la información y en un recuadro escribe su opinión sobre el producto,"es un comedero muy amplio y limpio", añade el comentario y este se muestra de forma destaca y con mayor prioridad sobre los demás comentarios.
@@ -510,10 +521,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** Un veterinario selecciona "comedero para loros", sale toda la información y en un recuadro escribe su opinión sobre el producto,"muy amplio", pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima de 10 caracteres.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -527,17 +538,17 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** llevar un registro de los productos que compro
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** Un usuario entra a la web, selecciona la sección de pedidos, se le muestra los pedidos que ha realizado y hace clic sobre uno para ver los productos asociados al mismo.
 
 * **Positivo:** Un usuario entra a la web, selecciona la sección de pedidos, se le muestra los pedidos que ha realizado y hace clic sobre el pedido nº10 para ver los productos asociados al mismo.
 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de pedidos y no se muestra ningún pedido ya que no ha realizado ningún pedido aún en la web.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -551,15 +562,15 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** saber que productos tengo que preparar para el envío
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El administrador entra a la web, selecciona la sección de pedidos y se le muestran todos los pedidos realizados a la clínica.
 
 * **Negativo:** El administrador entra a la web, selecciona la sección de pedidos y no se le muestran ningún pedido ya que no se ha realizado ningún pedido a la clínica.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -573,7 +584,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** encontrar más rápido el producto que busco
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona una categoría para filtrar, hace clic en el botón de filtrar y se le muestran todos los productos que coincidan con la categoría seleccionada.
 
 * **Positivo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona la categoría de animales exóticos, hace clic en el botón de filtrar y se le muestran todos los productos que pertenezca a dicha categoría.
@@ -582,10 +593,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona una categoría de animales exóticos, hace clic en el botón de filtrar y no se le muestra ningún producto ya que no hay ninguno a la venta que cumpla con la categoría seleccionada.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -599,7 +610,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** evitar que los usuarios tengan la opción de comprarlos cuando no hay stock
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona un producto sin stock, se le muestra la información completa y en lugar del botón de añadir al carrito aparece un mensaje informando de que el producto no está disponible.
 
 * **Positivo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona el producto "cepillo para gatos" que está sin stock, se le muestra la información completa y en lugar del botón de añadir al carrito aparece un mensaje informando de que el producto no está disponible.
@@ -608,10 +619,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona la categoría de "productos para gatos", hace clic en el botón de filtrar y no se le muestra ningún producto de gatos ya que no hay ninguno a la venta que cumpla con la categoría seleccionada.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -625,7 +636,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** poder acceder y usar los servicios disponibles
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El usuario entra a la web, hace clic sobre el botón de registro, introduce todos los datos en el formulario y se le crea una cuenta en el sistema.
 
 * **Positivo:** El usuario entra a la web, hace clic sobre el botón de registro, introduce datos como su Nombre, Apellidos, Correo... y se le crea una cuenta en el sistema.
@@ -634,10 +645,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El usuario entra a la web, hace clic sobre el botón de registro, introduce todos los datos del formulario menos su correo electrónico y se le muestra un mensaje informando de que todos los datos son obligatorios para el registro.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -651,15 +662,15 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** que puedan iniciar sesión en la web y realizar sus tareas 
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El administrador entra a la web, hace clic en la sección de veterinario, pulsa el botón de añadir veterinario, rellena todos los datos del formulario, selecciona el botón de guardar y la cuenta de veterinario se crea correctamente.
 
 * **Negativo:** El administrador entra a la web, hace clic en la sección de veterinario, pulsa el botón de añadir veterinario, rellena algunos datos del formulario, selecciona el botón de guardar y se le muestra un mensaje informando de que todos los datos son obligatorios para el registro.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -673,7 +684,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** expresar mi opinión sobre el paseo de una forma más amplia que con una valoración.
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** Un usuario selecciona un paseo, sale toda la información y en un recuadro escribe su opinión sobre el paseo, añade el comentario y este se muestra públicamente.
 
 * **Positivo:** Un usuario selecciona el paseo por Santa Justa, sale toda la información y en un recuadro escribe;"Muy buena zona para pasear tranquilamente", añade el comentario y este se muestra públicamente.
@@ -682,10 +693,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** Un usuario selecciona el paseo por Santa Justa, sale toda la información y en un recuadro escribe;"Buen Paseo", pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima de 24 caracteres.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -699,7 +710,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Para** evitar posible spam, bulos o comentarios ofensivos
 
-**Ejemplos de uso:**
+**Ejemplos generales de uso:**
 * **Positivo:** El administrador entra a la web, entra en los comentarios sobre un paseo y se encuentra con un mensaje de spam, pulsa sobre eliminar comentario y este se elimina correctamente.
 
 * **Positivo:** El administrador entra a la web, entra en los comentarios sobre el paseo por El Parque Maria Luisa y se encuentra con un mensaje;"Paseo perros por 10€", pulsa sobre eliminar comentario y este se elimina correctamente.
@@ -708,10 +719,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El administrador entra a la web, entra en los comentarios sobre el paseo por Bami, y no hay ningún comentario, por lo tanto no puede eliminar.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -724,8 +735,8 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Quiero** poder actualizar los productos que ofrece clínica
 
 **Para** mostrar a los clientes los productos disponibles actualizados de la clínica
-**Ejemplos de uso:**
 
+**Ejemplos generales de uso:**
 * **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto que desea actualizar, cambia los campos deseados, pulsa sobre el botón de actualizar y el producto con la información actualizada se muestra correctamente a los usuarios.
 
 * **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto "colonia para perros", cambia el stock a 10 unidades, pulsa sobre el botón de actualizar y el producto con la información actualizada se muestra correctamente a los usuarios.
@@ -736,10 +747,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto "colonia para perros", deja vacío el campo de Stock, pulsa sobre el botón de actualizar y se le muestra un mensaje informando de que toda la información debe ser rellenada en el formulario.
 
-|Entrada|Salida|
-|:-----:|:----:|
-|       |      |
-|       |      |
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 ***
 
@@ -751,9 +762,5 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 ## **[Plantilla de historias de usuario](https://imgur.com/MMzxu0c)**
 Cada historia de usuario debe contener ejemplos de uso/especificación y al menos un escenario positivo y negativo.
 Toda esta información se encuentra explicada en las diapositivas del Tema 2 de DP2.
-
-***
-
-
 
 ***
