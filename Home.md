@@ -293,26 +293,71 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** Un usuario selecciona el producto deseado, sale la información completa, inserta en la valoración un valor superior a los permitidos y no se permite añadir la valoración.
 
 **Ejemplos particulares de uso:**
-* **Positivo:** Un usuario selecciona el producto "Pienso Royal Canin" que ha comprado, sale la información completa y añade una valoración positiva.
+* **Positivo:** Un usuario selecciona el producto "Pienso Royal Canin" que ha comprado, sale la información completa y añade una valoración de un "5".
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Pienso Royal Canin"        |    "Comida premium para gatos"     |
+| description |     Excelente comida de perro      |      Excelente comida de gato      |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                 2                  |                  2                 |
+|  unitPrice  |               20.00                |                20.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
 
-* **Positivo:** Un usuario selecciona el producto "Pienso Royal Canin" que ha comprado, sale la información completa y añade una valoración positiva junto con el comentario;"A mi mascota le encanta esta marca de pienso".
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |                                    |                                    |
+| description |                                    |                                    |
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|productComment|              Entrada               |               Salida               |
+| :----------: | :--------------------------------: | :--------------------------------: |
+|   highlight  |                                    |               false                |
+|    rating    |                 5                  |                 5                  |
+
+* **Positivo:** Un usuario selecciona el producto "Pienso Royal Canin" que ha comprado, sale la información completa y añade una valoración de un "5" junto con el comentario;"A mi mascota le gusta este pienso".
+
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Pienso Royal Canin"        |    "Comida premium para gatos"     |
+| description |     Excelente comida de perro      |      Excelente comida de gato      |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                 2                  |                  2                 |
+|  unitPrice  |               20.00                |                20.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |            "Buenísima"             |             "Buenísima"            |
+| description |"A mi mascota le gusta este pienso" |"A mi mascota le gusta este pienso" |
+
+|productComment|              Entrada               |               Salida               |
+| :----------: | :--------------------------------: | :--------------------------------: |
+|   highlight  |                                    |               false                |
+|    rating    |                 5                  |                 5                  |
 
 * **Negativo:** Un usuario selecciona el producto "Arenero Negro", sale la información completa, inserta una valoración de 10 puntos y no se permite añadir la valoración, ya que la máxima valoración posible es de 5.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Pienso Royal Canin"        |    "Comida premium para gatos"     |
+| description |     Excelente comida de perro      |      Excelente comida de gato      |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                 2                  |                  2                 |
+|  unitPrice  |               20.00                |                20.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |                                    |                                    |
+| description |                                    |                                    |
+
+|productComment|              Entrada               |               Salida               |
+| :----------: | :--------------------------------: | :--------------------------------: |
+|   highlight  |                                    |                                    |
+|    rating    |                10                  |                 10                 |
 
 ***
 
