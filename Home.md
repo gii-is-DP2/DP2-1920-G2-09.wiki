@@ -415,9 +415,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos generales de uso:**
 * **Positivo:** El administrador selecciona un producto, sale toda la información, incluidos los comentarios. Observa que uno de ellos es SPAM y lo suprime.
 
-* **Positivo:** El administrador selecciona el producto "Cama de Mascota Grande", sale toda la información, incluidos los comentarios. Observa que uno de ellos es "Seguidme @carlos.cruz1", lo considera SPAM y lo suprime.
-
 * **Negativo:** El administrador selecciona un producto, sale toda la información, incluidos los comentarios. Elimina uno de ellos porque lo considera inapropiado. El usuario que lo había escrito realiza otro comentario indicando su descontento por la censura recibida.
+
+**Ejemplos particulares de uso:**
+* **Positivo:** El administrador selecciona el producto "Cama de Mascota Grande", sale toda la información, incluidos los comentarios. Observa que uno de ellos es "Seguidme @carlos.cruz1", lo considera SPAM y lo suprime.
 
 * **Negativo:** El administrador selecciona el producto "Pienso de Caballo", sale toda la información, incluidos los comentarios. Elimina el comentario "Mi caballo no anda bien desde que tomó este pienso". El usuario que lo había escrito realiza otro comentario indicando su descontento por la censura recibida.
 
@@ -441,9 +442,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos generales de uso:**
 * **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto", rellena la información al completo, hace clic en el botón de añadir y el producto se muestra correctamente a los usuarios.
 
-* **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto", rellena la información al completo, hace clic en el botón de añadir y el producto "Jaula para Loros" se muestra correctamente a los usuarios.
-
 * **Negativo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto",rellena parte de la información requerida, hace clic en el botón de añadir y se le muestra un mensaje informando de que toda la información debe ser rellenada en el formulario.
+
+**Ejemplos particulares de uso:**
+* **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto", rellena la información al completo, hace clic en el botón de añadir y el producto "Jaula para Loros" se muestra correctamente a los usuarios.
 
 * **Negativo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto",rellena el precio unitario con un valor negativo o igual a cero, hace clic en el botón de añadir y se le muestra un mensaje informando de que el precio del producto debe ser mayor que cero.
 
@@ -467,9 +469,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos generales de uso:**
 * **Positivo:** El veterinario busca a un usuario y le adjunta a su perfil una receta con el tratamiento que debe seguir su mascota.
 
-* **Positivo:** El veterinario busca a Pedro Molina y le adjunta a su perfil una receta con el tratamiento que debe seguir su Gato.
-
 * **Negativo:** El veterinario busca a un usuario y no puede añadir la receta porque la mascota aún no ha sido añadida al sistema.
+
+**Ejemplos particulares de uso:**
+* **Positivo:** El veterinario busca a Pedro Molina y le adjunta a su perfil una receta con el tratamiento que debe seguir su Gato.
 
 * **Negativo:** El veterinario busca a Pedro Molina y no puede añadir la receta porque su gato aún no ha sido añadido al sistema.
 
@@ -493,9 +496,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos generales de uso:**
 * **Positivo:** El usuario selecciona la sección de todas las recetas y observa una lista donde se muestran todas las recetas que ha tenido en algún momento.
 
-* **Positivo:** El usuario selecciona la sección de todas las recetas y observa una lista donde se muestran las 5 recetas que ha tenido cualquiera de sus mascotas.
-
 * **Negativo:** El usuario selecciona la sección de todas las recetas y no le aparece ninguna porque nunca ha tenido recetas.
+
+**Ejemplos particulares de uso:**
+* **Positivo:** El usuario selecciona la sección de todas las recetas y observa una lista donde se muestran las 5 recetas que ha tenido cualquiera de sus mascotas.
 
 * **Negativo:** El usuario selecciona la sección de todas las recetas y no le aparece ninguna porque nunca ha tenido recetas ninguna de sus mascotas.
 
@@ -519,9 +523,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos generales de uso:**
 * **Positivo:** El administrador del sistema recibe un pedido que no puede ser atendido por problemas con el stock y lo cancela.
 
-* **Positivo:** El administrador del sistema recibe un pedido de 10 "Juguetes para loros " que no puede ser atendido porque la cantidad del stock actual es de 9 y lo cancela.
-
 * **Negativo:** El administrador del sistema recibe un pedido pero por problemas de personal es incapaz de atenderlo y lo cancela
+
+**Ejemplos particulares de uso:**
+* **Positivo:** El administrador del sistema recibe un pedido de 10 "Juguetes para loros " que no puede ser atendido porque la cantidad del stock actual es de 9 y lo cancela.
 
 * **Negativo:** El administrador del sistema recibe un pedido de de 10 "Juguetes para loros " pero la persona encargada de preparar dicho pedido es incapaz de atenderlo y lo cancela.
 
@@ -545,9 +550,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos generales de uso:**
 * **Positivo:** El administrador descubre una ruta idónea para pasear a las mascotas y la añade a la web.
 
-* **Positivo:** El administrador descubre una ruta por Triana para pasear a los perros  y la añade a la web.
-
 * **Negativo:** El administrador descubre una ruta idónea para pasear a las mascotas, sin embargo, dada la naturaleza de la misma, no es posible añadirla.
+
+**Ejemplos particulares de uso:**
+* **Positivo:** El administrador descubre una ruta por Triana para pasear a los perros  y la añade a la web.
 
 * **Negativo:** El administrador descubre una ruta idónea para pasear a las mascotas por Sevilla Este, sin embargo, dada la proximidad a Autovías, no es posible añadirla.
 
@@ -571,9 +577,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos generales de uso:**
 * **Positivo:** El administrador descubre que uno de los paseos puede mejorar, lo selecciona y lo edita para hacer una ruta mejor.
 
-* **Positivo:** El administrador descubre que el paseo por Triana puede mejorar al añadir un desvío en la tercera calle, lo selecciona y lo edita para hacer una ruta mejor.
-
 * **Negativo:** El administrador descubre que uno de los paseos ya no puede realizarse y, por tanto, lo elimina.
+
+**Ejemplos particulares de uso:**
+* **Positivo:** El administrador descubre que el paseo por Triana puede mejorar al añadir un desvío en la tercera calle, lo selecciona y lo edita para hacer una ruta mejor.
 
 * **Negativo:** El administrador descubre que el paseo por Reina Mercedes ya no puede realizarse y, por tanto, lo elimina.
 
