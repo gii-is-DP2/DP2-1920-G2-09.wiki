@@ -35,19 +35,39 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos y no se le muestra ningún producto porque no hay ningún producto añadido al sistema.
 
 **Ejemplos particulares de uso:**
-* **Positivo:** Un usuario entra a la web, selecciona la sección de productos de perros y se le muestra los productos que ofrece la clínica relacionado con los perros junto con la información de los mismos.
+* **Positivo:** Un usuario entra a la web, busca "productos de perros" y se le muestra los productos que ofrece la clínica que presentan en su nombre alguna de esas palabras junto con la información de los mismos.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Productos de perros"       |        "Cepillo para perros"       |
+| description |                                    | Cepillo para perros de pelo largo  |
+|  urlImage   |                                    |     http://www.imageproduct.com    |
+|    stock    |                                    |                  7                 |
+|  unitPrice  |                                    |                15.00               |
+|  category   |                                    |                Pets                |
+|  available  |                                    |                True                |
 
-* **Negativo:** Un usuario entra a la web, selecciona la sección de productos de limpieza de mascotas y no se le muestra ningún producto porque no hay ningún producto añadido al sistema relacionado con lo anteriormente dicho.
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Productos de perros"       |        "Comida para perros"        |
+| description |                                    |  Comida para perros de pelo largo  |
+|  urlImage   |                                    |     http://www.imageproduct.com    |
+|    stock    |                                    |                 35                 |
+|  unitPrice  |                                    |                10.00               |
+|  category   |                                    |                Pets                |
+|  available  |                                    |                True                |
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+* **Negativo:** Un usuario entra a la web, busca "limpieza de mascotas" y no se le muestra ningún producto porque no hay ningún producto añadido al sistema relacionado con lo anteriormente dicho.
+
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Productos de perros"       |                                    |
+| description |                                    |                                    |
+|  urlImage   |                                    |                                    |
+|    stock    |                                    |                                    |
+|  unitPrice  |                                    |                                    |
+|  category   |                                    |                                    |
+|  available  |                                    |                                    |
 
 ***
 ## **[HU02](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/2)**
@@ -66,19 +86,30 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto deseado y el stock que aparece en esta vista no se corresponde con el que se mostraba en la vista anterior porque otro usuario lo ha comprado en ese intervalo de tiempo.
 
 **Ejemplos particulares de uso:**
-* **Positivo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el artículo de pelota para gatos y se le expone la información completa del mismo así como un comentario destacado realizado por un veterinario.
+* **Positivo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el artículo de "pelota para gatos" y se le expone la información completa del mismo así como un comentario destacado realizado por un veterinario.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |         "Pelota para gatos"        |         "Pelota para gatos"        |
+| description |                                    |    Pelota de juguete para gatos    |
+|  urlImage   |                                    |     http://www.imageproduct.com    |
+|    stock    |                 10                 |                 10                 |
+|  unitPrice  |                25.00               |                25.00               |
+|  category   |                                    |                Pets                |
+|  available  |                True                |                True                |
 
-* **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto de gel para caballos y el stock que aparece en esta vista no se corresponde con el que se mostraba en la vista anterior porque otro usuario lo ha comprado en ese intervalo de tiempo.
+* **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto de "gel para caballos" y el stock que aparece en esta vista no se corresponde con el que se mostraba en la vista anterior porque otro usuario lo ha comprado en ese intervalo de tiempo.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |         "Gel para caballos"        |         "Gel para caballos"        |
+| description |   Gel para lavar a los caballos    |   Gel para lavar a los caballos    |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                10                  |                  7                 |
+|  unitPrice  |               5.00                 |                5.00                |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
 ***
 
 ## **[HU03](https://github.com/gii-is-DP2/DP2-1920-G2-09/issues/3)**
@@ -109,9 +140,15 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 |  category   |               Pets                 |                Pets                |
 |  available  |               True                 |                True                |
 
-|   Pedido    |              Entrada               |               Salida               |
+|    Item     |              Entrada               |               Salida               |
 | :---------: | :--------------------------------: | :--------------------------------: |
-|  available  |               True                 |                True                |
+|  quantity   |                                    |                 3                  |
+|   price     |                                    |               45.00                |
+
+|    Order    |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|  orderDate  |                                    |             2020/02/20             |
+| totalPrice  |                                    |               45.00                |
 
 * **Negativo:** Un usuario entra a la web, selecciona la sección de productos, se le muestra los productos que ofrece la clínica, selecciona el producto "jaula para agapornis", elige 5 unidades de dicho producto, hace clic en el botón de añadir al carrito y el producto no se añade porque el stock disponible en ese momento de dicho producto es de 2 unidades.
 
@@ -125,9 +162,15 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 |  category   |               Pets                 |                Pets                |
 |  available  |               True                 |                True                |
 
-|   Pedido    |              Entrada               |               Salida               |
+|    Item     |              Entrada               |               Salida               |
 | :---------: | :--------------------------------: | :--------------------------------: |
-|             |                                    |                                    |
+|  quantity   |                                    |                                    |
+|   price     |                                    |                                    |
+
+|    Order    |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|  orderDate  |                                    |                                    |
+| totalPrice  |                                    |                                    |
 
 ***
 
@@ -154,10 +197,20 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 |    name     |        "Trasportín de loros"       |        "Trasportín de loros"       |
 | description | Maleta para el transporte de loros | Maleta para el transporte de loros |
 |  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
-|    stock    |                 0                  |                  3                 |
+|    stock    |                9                   |                  9                 |
 |  unitPrice  |              100.00                |               100.00               |
 |  category   |               Pets                 |                Pets                |
 |  available  |               True                 |                True                |
+
+|    Item     |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|  quantity   |                 1                  |                 3                  |
+|   price     |              100.00                |               300.00               |
+
+|    Order    |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|  orderDate  |             2020/02/20             |             2020/02/20             |
+| totalPrice  |               300.00               |               300.00               |
 
 * **Negativo:** Un usuario entra a la web, selecciona su carrito, se le muestra los productos almacenados en esta sección durante su compra actual, selecciona el producto "comida premium para gatos", aumenta la cantidad de dicho producto en 5 unidades, hace clic en el botón de guardar y el producto no se modifica porque el stock disponible en ese momento es de 2 unidades.
 
@@ -170,6 +223,16 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 |  unitPrice  |               20.00                |                20.00               |
 |  category   |               Pets                 |                Pets                |
 |  available  |               True                 |                True                |
+
+|    Item     |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|  quantity   |                 5                  |                 2                  |
+|   price     |              100.00                |               40.00                |
+
+|    Order    |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|  orderDate  |             2020/02/20             |             2020/02/20             |
+| totalPrice  |               40.00                |               40.00                |
 
 ***
 
