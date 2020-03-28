@@ -297,8 +297,8 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 |   Product   |              Entrada               |               Salida               |
 | :---------: | :--------------------------------: | :--------------------------------: |
-|    name     |        "Pienso Royal Canin"        |    "Comida premium para gatos"     |
-| description |     Excelente comida de perro      |      Excelente comida de gato      |
+|    name     |        "Pienso Royal Canin"        |        "Pienso Royal Canin"        |
+| description |     Excelente comida de perro      |     Excelente comida de perro      |
 |  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
 |    stock    |                 2                  |                  2                 |
 |  unitPrice  |               20.00                |                20.00               |
@@ -319,8 +319,8 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 |   Product   |              Entrada               |               Salida               |
 | :---------: | :--------------------------------: | :--------------------------------: |
-|    name     |        "Pienso Royal Canin"        |    "Comida premium para gatos"     |
-| description |     Excelente comida de perro      |      Excelente comida de gato      |
+|    name     |        "Pienso Royal Canin"        |        "Pienso Royal Canin"        |
+| description |     Excelente comida de perro      |     Excelente comida de perro      |
 |  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
 |    stock    |                 2                  |                  2                 |
 |  unitPrice  |               20.00                |                20.00               |
@@ -341,8 +341,8 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 |   Product   |              Entrada               |               Salida               |
 | :---------: | :--------------------------------: | :--------------------------------: |
-|    name     |        "Pienso Royal Canin"        |    "Comida premium para gatos"     |
-| description |     Excelente comida de perro      |      Excelente comida de gato      |
+|    name     |        "Pienso Royal Canin"        |        "Pienso Royal Canin"        |
+| description |     Excelente comida de perro      |     Excelente comida de perro      |
 |  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
 |    stock    |                 2                  |                  2                 |
 |  unitPrice  |               20.00                |                20.00               |
@@ -357,7 +357,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 |productComment|              Entrada               |               Salida               |
 | :----------: | :--------------------------------: | :--------------------------------: |
 |   highlight  |                                    |                                    |
-|    rating    |                10                  |                 10                 |
+|    rating    |                10                  |                                    |
 
 ***
 
@@ -379,26 +379,66 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** Un usuario selecciona un producto, sale toda la información y en un recuadro escribe su opinión sobre el producto, pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima.
 
 **Ejemplos particulares de uso:**
-* **Positivo:** Un usuario selecciona el producto "Pienso Ultima", sale toda la información y en un recuadro escribe su opinión sobre la mejoría de su mascota desde que toma dicho producto, añade el comentario y este se muestra públicamente.
+* **Positivo:** Un usuario selecciona el producto "Pienso Ultima", sale toda la información y en un recuadro escribe "Este pienso es lo mas", añade el comentario y este se muestra públicamente.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |           "Pienso Ultima"          |           "Pienso Ultima"          |
+| description |   Excelente comida para mascotas   |   Excelente comida para mascotas   |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                12                  |                 12                 |
+|  unitPrice  |               10.00                |                10.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
 
-* **Positivo:** Un usuario selecciona el producto "Pienso Ultima", sale toda la información y en un recuadro escribe su opinión sobre la mejoría de su mascota desde que toma dicho producto, añade el comentario y una valoracion de 5 puntos sobre 5 y este se muestra públicamente.
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |            "Buenísima"             |             "Buenísima"            |
+| description |       "Este pienso es lo mas"      |       "Este pienso es lo mas"      |
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+* **Positivo:** Un usuario selecciona el producto "Pienso Ultima", sale toda la información y en un recuadro escribe su opinión sobre la mejoría de su mascota desde que toma dicho producto, añade el comentario y una valoración de 5 puntos sobre 5 y este se muestra públicamente.
+
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |           "Pienso Ultima"          |           "Pienso Ultima"          |
+| description |   Excelente comida para mascotas   |   Excelente comida para mascotas   |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                12                  |                 12                 |
+|  unitPrice  |               10.00                |                10.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |            "Buenísima"             |             "Buenísima"            |
+| description |       "Este pienso es lo mas"      |       "Este pienso es lo mas"      |
+
+|productComment|              Entrada               |               Salida               |
+| :----------: | :--------------------------------: | :--------------------------------: |
+|   highlight  |                                    |               false                |
+|    rating    |                 5                  |                 5                  |
 
 * **Negativo:** Un usuario selecciona el producto "Correa con GPS", sale toda la información y en un recuadro escribe su opinión sobre dicha correa, pero no le permite añadir el comentario ya que el comentario es "Buena Correa", y este tiene que tener una longitud mínima.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |           "Pienso Ultima"          |           "Pienso Ultima"          |
+| description |   Excelente comida para mascotas   |   Excelente comida para mascotas   |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                12                  |                 12                 |
+|  unitPrice  |               10.00                |                10.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |            "Buenísima"             |             "Buenísima"            |
+| description |       "Este pienso es lo mas"      |       "Este pienso es lo mas"      |
+
+|productComment|              Entrada               |               Salida               |
+| :----------: | :--------------------------------: | :--------------------------------: |
+|   highlight  |                                    |               false                |
+|    rating    |                 5                  |                 5                  |
 
 ***
 
@@ -420,12 +460,42 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** El administrador selecciona el producto "Cama de Mascota Grande", sale toda la información, incluidos los comentarios. Observa que uno de ellos es "Seguidme @carlos.cruz1", lo considera SPAM y lo suprime.
 
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |      "Cama de Mascota Grande"      |      "Cama de Mascota Grande"      |
+| description |Excelente cama para mascotas grande |Excelente cama para mascotas grande |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                15                  |                 15                 |
+|  unitPrice  |              150.00                |               150.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |           "Follow Back"            |                                    |
+| description |      "Seguidme @carlos.cruz1"      |                                    |
+
 * **Negativo:** El administrador selecciona el producto "Pienso de Caballo", sale toda la información, incluidos los comentarios. Elimina el comentario "Mi caballo no anda bien desde que tomó este pienso". El usuario que lo había escrito realiza otro comentario indicando su descontento por la censura recibida.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |      "Cama de Mascota Grande"      |      "Cama de Mascota Grande"      |
+| description |Excelente cama para mascotas grande |Excelente cama para mascotas grande |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                15                  |                 15                 |
+|  unitPrice  |              150.00                |               150.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |               "Malo"               |                                    |
+| description |"Mi caballo no anda bien desde que tomó este pienso"|                    |
+
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |             "Censura"              |             "Censura"              |
+| description |         "Eres un dictador"         |         "Eres un dictador"         |
 
 ***
 
@@ -445,14 +515,29 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto",rellena parte de la información requerida, hace clic en el botón de añadir y se le muestra un mensaje informando de que toda la información debe ser rellenada en el formulario.
 
 **Ejemplos particulares de uso:**
-* **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto", rellena la información al completo, hace clic en el botón de añadir y el producto "Jaula para Loros" se muestra correctamente a los usuarios.
+* **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto", rellena la información al completo del producto "Jaula para Loros", hace clic en el botón de añadir y este se muestra correctamente a los usuarios.
 
-* **Negativo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto",rellena el precio unitario con un valor negativo o igual a cero, hace clic en el botón de añadir y se le muestra un mensaje informando de que el precio del producto debe ser mayor que cero.
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Jaula para Loros"          |        "Jaula para Loros"          |
+| description |         Jaula para loros           |         Jaula para loros           |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                5                   |                 5                  |
+|  unitPrice  |              150.00                |               150.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+* **Negativo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "añadir producto",rellena el precio unitario con un valor 0, hace clic en el botón de añadir y se le muestra un mensaje informando de que el precio del producto debe ser mayor que cero.
+
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Jaula para Loros"          |                                    |
+| description |         Jaula para loros           |                                    |
+|  urlImage   |    http://www.imageproduct.com     |                                    |
+|    stock    |                0                   |                                    |
+|  unitPrice  |              150.00                |                                    |
+|  category   |               Pets                 |                                    |
+|  available  |               True                 |                                    |
 
 ***
 
@@ -473,6 +558,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Ejemplos particulares de uso:**
 * **Positivo:** El veterinario busca a Pedro Molina y le adjunta a su perfil una receta con el tratamiento que debe seguir su Gato.
+
+|  prescription  |              Entrada               |               Salida               |
+| :------------: | :--------------------------------: | :--------------------------------: |
+|  description   |     "Toma paracetamol de gato"     |     "Toma paracetamol de gato"     |
+|prescriptionDate|             2020/10/20             |             2020/10/20             |
 
 * **Negativo:** El veterinario busca a Pedro Molina y no puede añadir la receta porque su gato aún no ha sido añadido al sistema.
 
