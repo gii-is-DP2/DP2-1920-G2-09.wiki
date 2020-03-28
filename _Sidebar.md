@@ -1,1 +1,0 @@
-# Documento de resumen del Sprint nº 1
