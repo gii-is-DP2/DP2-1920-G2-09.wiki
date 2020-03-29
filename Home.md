@@ -1040,19 +1040,39 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** Un usuario selecciona un paseo, sale toda la información y en un recuadro escribe su opinión sobre el paseo, pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima.
 
 **Ejemplos particulares de uso:**
-* **Positivo:** Un usuario selecciona el paseo por Santa Justa, sale toda la información y en un recuadro escribe;"Muy buena zona para pasear tranquilamente", añade el comentario y este se muestra públicamente.
+* **Positivo:** Un usuario selecciona el paseo por Triana, sale toda la información y en un recuadro escribe;"Muy buena zona para pasear tranquilamente", añade el comentario y este se muestra públicamente.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|      walk     |              Entrada               |               Salida               |
+| :-----------: | :--------------------------------: | :--------------------------------: |
+|      name     |         "Paseo por Triana"         |         "Paseo por Triana"         |
+|  description  |      "Bonita ruta para pasear"     |      "Bonita ruta para pasear"     |
+|     place     |               Triana               |               Triana               |
 
-* **Negativo:** Un usuario selecciona el paseo por Santa Justa, sale toda la información y en un recuadro escribe;"Buen Paseo", pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima de 24 caracteres.
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |            "Maravilloso"           |            "Maravilloso"           |
+| description |"Muy buena zona para pasear tranquilamente"|"Muy buena zona para pasear tranquilamente"|
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+| walkComment |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+| isIncidence |               False                |               False                |
+
+* **Negativo:** Un usuario selecciona el paseo por Triana, sale toda la información y en un recuadro escribe;"Buen Paseo", pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima de 24 caracteres.
+
+|      walk     |              Entrada               |               Salida               |
+| :-----------: | :--------------------------------: | :--------------------------------: |
+|      name     |         "Paseo por Triana"         |         "Paseo por Triana"         |
+|  description  |      "Bonita ruta para pasear"     |      "Bonita ruta para pasear"     |
+|     place     |               Triana               |               Triana               |
+
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |            "Maravilloso"           |            "Maravilloso"           |
+| description |            "Buen paseo"            |            "Buen paseo"            |
+
+| walkComment |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+| isIncidence |               False                |               False                |
 
 ***
 
