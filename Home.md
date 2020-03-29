@@ -566,10 +566,10 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 * **Negativo:** El veterinario busca a Pedro Molina y no puede añadir la receta porque su gato aún no ha sido añadido al sistema.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|  prescription  |              Entrada               |               Salida               |
+| :------------: | :--------------------------------: | :--------------------------------: |
+|  description   |     "Toma paracetamol de gato"     |                                    |
+|prescriptionDate|             2020/10/20             |                                    |
 
 ***
 
@@ -589,14 +589,29 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 * **Negativo:** El usuario selecciona la sección de todas las recetas y no le aparece ninguna porque nunca ha tenido recetas.
 
 **Ejemplos particulares de uso:**
-* **Positivo:** El usuario selecciona la sección de todas las recetas y observa una lista donde se muestran las 5 recetas que ha tenido cualquiera de sus mascotas.
+* **Positivo:** El usuario selecciona la sección de todas las recetas y observa una lista donde se muestran las 3 recetas que ha tenido cualquiera de sus mascotas.
+
+|  prescription  |              Entrada               |               Salida               |
+| :------------: | :--------------------------------: | :--------------------------------: |
+|  description   |                                    |     "Toma paracetamol de gato"     |
+|prescriptionDate|                                    |             2019/10/20             |
+
+|  prescription  |              Entrada               |               Salida               |
+| :------------: | :--------------------------------: | :--------------------------------: |
+|  description   |                                    |     "Toma paracetamol de perro"    |
+|prescriptionDate|                                    |             2019/11/22             |
+
+|  prescription  |              Entrada               |               Salida               |
+| :------------: | :--------------------------------: | :--------------------------------: |
+|  description   |                                    |      "Toma ibuprofeno de gato"     |
+|prescriptionDate|                                    |             2019/12/26             |
 
 * **Negativo:** El usuario selecciona la sección de todas las recetas y no le aparece ninguna porque nunca ha tenido recetas ninguna de sus mascotas.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|  prescription  |              Entrada               |               Salida               |
+| :------------: | :--------------------------------: | :--------------------------------: |
+|  description   |                                    |                                    |
+|prescriptionDate|                                    |                                    |
 
 ***
 
@@ -645,6 +660,12 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** El administrador descubre una ruta por Triana para pasear a los perros  y la añade a la web.
 
+|      walk     |              Entrada               |               Salida               |
+| :-----------: | :--------------------------------: | :--------------------------------: |
+|      name     |         "Paseo por Triana"         |         "Paseo por Triana"         |
+|  description  |      "Bonita ruta para pasear"     |      "Bonita ruta para pasear"     |
+|     place     |               Triana               |               Triana               |
+
 * **Negativo:** El administrador descubre una ruta idónea para pasear a las mascotas por Sevilla Este, sin embargo, dada la proximidad a Autovías, no es posible añadirla.
 
 |Entidad|Entrada|Salida|
@@ -672,12 +693,18 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** El administrador descubre que el paseo por Triana puede mejorar al añadir un desvío en la tercera calle, lo selecciona y lo edita para hacer una ruta mejor.
 
-* **Negativo:** El administrador descubre que el paseo por Reina Mercedes ya no puede realizarse y, por tanto, lo elimina.
-
 |Entidad|Entrada|Salida|
 |:-----:|:-----:|:----:|
 |       |       |      |
 |       |       |      |
+
+* **Negativo:** El administrador descubre que el paseo por Reina Mercedes ya no puede realizarse y, por tanto, lo elimina.
+
+|      walk     |              Entrada               |               Salida               |
+| :-----------: | :--------------------------------: | :--------------------------------: |
+|      name     |         "Paseo por Reina"          |                                    |
+|  description  |      "Bonita ruta para pasear"     |                                    |
+|     place     |           Reina Mercedes           |                                    |
 
 ***
 
@@ -699,12 +726,19 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** El usuario selecciona la sección de paseos y observa una lista donde se muestran todas los paseos recomendados por la zona en la que vive.
 
+|      walk     |              Entrada               |               Salida               |
+| :-----------: | :--------------------------------: | :--------------------------------: |
+|      name     |                                    |         "Paseo por Triana"         |
+|  description  |                                    |      "Bonita ruta para pasear"     |
+|     place     |                                    |               Triana               |
+
 * **Negativo:** El usuario selecciona la sección de paseos y no le aparece ninguno porque no hay paseos recomendados cerca de la zona en la que vive.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|      walk     |              Entrada               |               Salida               |
+| :-----------: | :--------------------------------: | :--------------------------------: |
+|      name     |                                    |                                    |
+|  description  |                                    |                                    |
+|     place     |                                    |                                    |
 
 ***
 
@@ -726,12 +760,47 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** Un veterinario selecciona "comedero para loros", sale toda la información y en un recuadro escribe su opinión sobre el producto,"es un comedero muy amplio y limpio", añade el comentario y este se muestra de forma destaca y con mayor prioridad sobre los demás comentarios.
 
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |       "Comedero para loros"        |       "Comedero para loros"        |
+| description |   Excelente comedero para loros    |    Excelente comedero para loros   |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                22                  |                 22                 |
+|  unitPrice  |               20.00                |                20.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |            "Buenísimo"             |             "Buenísimo"            |
+| description |"Es un comedero muy amplio y limpio"|"Es un comedero muy amplio y limpio"|
+
+|productComment|              Entrada               |               Salida               |
+| :----------: | :--------------------------------: | :--------------------------------: |
+|   highlight  |                                    |                True                |
+|    rating    |                 5                  |                 5                  |
+
 * **Negativo:** Un veterinario selecciona "comedero para loros", sale toda la información y en un recuadro escribe su opinión sobre el producto,"muy amplio", pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima de 10 caracteres.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |       "Comedero para loros"        |       "Comedero para loros"        |
+| description |   Excelente comedero para loros    |    Excelente comedero para loros   |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                22                  |                 22                 |
+|  unitPrice  |               20.00                |                20.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
+|   Comment   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    title    |            "Buenísimo"             |             "Buenísimo"            |
+| description |            "Muy amplio"            |            "Muy amplio"            |
+
+|productComment|              Entrada               |               Salida               |
+| :----------: | :--------------------------------: | :--------------------------------: |
+|   highlight  |                                    |                True                |
+|    rating    |                 5                  |                 5                  |
 
 ***
 
@@ -773,12 +842,52 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos generales de uso:**
 * **Positivo:** El administrador entra a la web, selecciona la sección de pedidos y se le muestran todos los pedidos realizados a la clínica.
 
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |    "Comida premium para gatos"     |    "Comida premium para gatos"     |
+| description |      Excelente comida de gato      |      Excelente comida de gato      |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                 2                  |                  2                 |
+|  unitPrice  |               20.00                |                20.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
+|    Item     |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|  quantity   |                 5                  |                 2                  |
+|   price     |              100.00                |               40.00                |
+
+|    Order    |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|  orderDate  |             2020/02/20             |             2020/02/20             |
+| totalPrice  |               40.00                |               40.00                |
+
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Trasportín de loros"       |        "Trasportín de loros"       |
+| description | Maleta para el transporte de loros | Maleta para el transporte de loros |
+|  urlImage   |    http://www.imageproduct.com     |     http://www.imageproduct.com    |
+|    stock    |                9                   |                  9                 |
+|  unitPrice  |              100.00                |               100.00               |
+|  category   |               Pets                 |                Pets                |
+|  available  |               True                 |                True                |
+
+|    Item     |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|  quantity   |                 1                  |                 3                  |
+|   price     |              100.00                |               300.00               |
+
+|    Order    |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|  orderDate  |             2020/02/20             |             2020/02/20             |
+| totalPrice  |               300.00               |               300.00               |
+
 * **Negativo:** El administrador entra a la web, selecciona la sección de pedidos y no se le muestran ningún pedido ya que no se ha realizado ningún pedido a la clínica.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|    Order    |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|  orderDate  |                                    |                                    |
+| totalPrice  |                                    |                                    |
 
 ***
 
@@ -799,6 +908,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Ejemplos particulares de uso:**
 * **Positivo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona la categoría de animales exóticos, hace clic en el botón de filtrar y se le muestran todos los productos que pertenezca a dicha categoría.
+
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Negativo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona una categoría de animales exóticos, hace clic en el botón de filtrar y no se le muestra ningún producto ya que no hay ninguno a la venta que cumpla con la categoría seleccionada.
 
@@ -827,12 +941,27 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona el producto "cepillo para gatos" que está sin stock, se le muestra la información completa y en lugar del botón de añadir al carrito aparece un mensaje informando de que el producto no está disponible.
 
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Cepillo para gatos"        |        "Cepillo para gatos"        |
+| description |                                    |      Excelente cepillo de gato     |
+|  urlImage   |                                    |     http://www.imageproduct.com    |
+|    stock    |                 0                  |                  0                 |
+|  unitPrice  |               20.00                |                20.00               |
+|  category   |                                    |                Pets                |
+|  available  |               False                |                False               |
+
 * **Negativo:** El usuario entra a la web, selecciona la sección de productos, se le muestran todos los productos a la venta, selecciona la categoría de "productos para gatos", hace clic en el botón de filtrar y no se le muestra ningún producto de gatos ya que no hay ninguno a la venta que cumpla con la categoría seleccionada.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |                                    |                                    |
+| description |                                    |                                    |
+|  urlImage   |                                    |                                    |
+|    stock    |                                    |                                    |
+|  unitPrice  |                                    |                                    |
+|  category   |                                    |                                    |
+|  available  |                                    |                                    |
 
 ***
 
@@ -853,6 +982,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Ejemplos particulares de uso:**
 * **Positivo:** El usuario entra a la web, hace clic sobre el botón de registro, introduce datos como su Nombre, Apellidos, Correo... y se le crea una cuenta en el sistema.
+
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Negativo:** El usuario entra a la web, hace clic sobre el botón de registro, introduce todos los datos del formulario menos su correo electrónico y se le muestra un mensaje informando de que todos los datos son obligatorios para el registro.
 
@@ -875,6 +1009,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Ejemplos generales de uso:**
 * **Positivo:** El administrador entra a la web, hace clic en la sección de veterinario, pulsa el botón de añadir veterinario, rellena todos los datos del formulario, selecciona el botón de guardar y la cuenta de veterinario se crea correctamente.
+
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Negativo:** El administrador entra a la web, hace clic en la sección de veterinario, pulsa el botón de añadir veterinario, rellena algunos datos del formulario, selecciona el botón de guardar y se le muestra un mensaje informando de que todos los datos son obligatorios para el registro.
 
@@ -903,6 +1042,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** Un usuario selecciona el paseo por Santa Justa, sale toda la información y en un recuadro escribe;"Muy buena zona para pasear tranquilamente", añade el comentario y este se muestra públicamente.
 
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
+
 * **Negativo:** Un usuario selecciona el paseo por Santa Justa, sale toda la información y en un recuadro escribe;"Buen Paseo", pero no le permite añadir el comentario ya que este tiene que tener una longitud mínima de 24 caracteres.
 
 |Entidad|Entrada|Salida|
@@ -929,6 +1073,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Ejemplos particulares de uso:**
 * **Positivo:** El administrador entra a la web, entra en los comentarios sobre el paseo por El Parque Maria Luisa y se encuentra con un mensaje;"Paseo perros por 10€", pulsa sobre eliminar comentario y este se elimina correctamente.
+
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Negativo:** El administrador entra a la web, entra en los comentarios sobre el paseo por Bami, y no hay ningún comentario, por lo tanto no puede eliminar.
 
@@ -958,6 +1107,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 **Ejemplos particulares de uso:**
 * **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto "colonia para perros", cambia el stock a 10 unidades, pulsa sobre el botón de actualizar y el producto con la información actualizada se muestra correctamente a los usuarios.
+
+|Entidad|Entrada|Salida|
+|:-----:|:-----:|:----:|
+|       |       |      |
+|       |       |      |
 
 * **Negativo:** El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto "colonia para perros", deja vacío el campo de Stock, pulsa sobre el botón de actualizar y se le muestra un mensaje informando de que toda la información debe ser rellenada en el formulario.
 
