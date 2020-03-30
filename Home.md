@@ -61,7 +61,7 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 
 |   Product   |              Entrada               |               Salida               |
 | :---------: | :--------------------------------: | :--------------------------------: |
-|    name     |        "Productos de perros"       |                                    |
+|    name     |    "Productos de rinocerontes"     |                                    |
 | description |                                    |                                    |
 |  urlImage   |                                    |                                    |
 |    stock    |                                    |                                    |
@@ -693,11 +693,11 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** El administrador descubre que el paseo por Triana puede mejorar al añadir un desvío en la tercera calle, lo selecciona y lo edita para hacer una ruta mejor.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
-
+|      walk     |              Entrada               |               Salida               |
+| :-----------: | :--------------------------------: | :--------------------------------: |
+|      name     |         "Paseo por Triana"          |            "Paseo por Triana"                        |
+|  description  |      "Excelente Barrio"     |                 "Excelente Barrio, utilizar el desvío de la tercera calle"                   |
+|     place     |           Barrio de Triana           |       Barrio de Triana                             |
 * **Negativo:** El administrador descubre que el paseo por Reina Mercedes ya no puede realizarse y, por tanto, lo elimina.
 
 |      walk     |              Entrada               |               Salida               |
@@ -983,17 +983,29 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:** El usuario entra a la web, hace clic sobre el botón de registro, introduce datos como su Nombre, Apellidos, Correo... y se le crea una cuenta en el sistema.
 
-|Entidad|Entrada|Salida|
+|Owner|Entrada|Salida|
 |:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|      firstName|   Rosa    |  Rosa        |
+|      lastName|    Ruiz   |     Ruiz    |
+|      address|     Calle Jaramillo 45  |  Calle Jaramillo 45    |
+|      city|    Badajoz|   Badajoz   |
+|      phone|   924 51 61 71    |   924 51 61 71   |
+|     usernanme|   roru1234    |    roru1234   |
+|      email|     roru@gmail.com  |   roru@gmail.com    |
+|      paassword|   miperro1234    |miperro1234    |
 
 * **Negativo:** El usuario entra a la web, hace clic sobre el botón de registro, introduce todos los datos del formulario menos su correo electrónico y se le muestra un mensaje informando de que todos los datos son obligatorios para el registro.
 
-|Entidad|Entrada|Salida|
+|Owner|Entrada|Salida|
 |:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|      firstName|  |          |
+|      lastName|    Ruiz   |     Ruiz    |
+|      address|     Calle Jaramillo 45  |  Calle Jaramillo 45    |
+|      city|    Badajoz|   Badajoz   |
+|      phone|   924 51 61 71    |   924 51 61 71   |
+|     usernanme|   |    |
+|      email|     roru@gmail.com  |   roru@gmail.com    |
+|      paassword|   miperro1234    |miperro1234    |
 
 ***
 
@@ -1010,17 +1022,25 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos generales de uso:**
 * **Positivo:** El administrador entra a la web, hace clic en la sección de veterinario, pulsa el botón de añadir veterinario, rellena todos los datos del formulario, selecciona el botón de guardar y la cuenta de veterinario se crea correctamente.
 
-|Entidad|Entrada|Salida|
+|Vet|Entrada|Salida|
 |:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|     firstName|    Pedro   |Pedro   |
+|     lastName|    López   |López   |
+| specilaties| dentista | dentista |
+| username|plopez | plopez|
+|email| plopez@gmail.com |  plopez@gmail.com |
+|password| pppp1234 |pppp1234 |
 
 * **Negativo:** El administrador entra a la web, hace clic en la sección de veterinario, pulsa el botón de añadir veterinario, rellena algunos datos del formulario, selecciona el botón de guardar y se le muestra un mensaje informando de que todos los datos son obligatorios para el registro.
 
-|Entidad|Entrada|Salida|
+|Vet|Entrada|Salida|
 |:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|     firstName|    Pedro   |Pedro   |
+|     lastName|    López   |López   |
+| specialties| dentista | dentista |
+| username|| |
+|email| plopez@gmail.com |  plopez@gmail.com |
+|password| ||
 
 ***
 
@@ -1128,17 +1148,26 @@ Nuestro proyecto es una extensión de "Pet Clinic" y por lo tanto, consideramos 
 **Ejemplos particulares de uso:**
 * **Positivo:**  El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto "colonia para perros", cambia el stock a 10 unidades, pulsa sobre el botón de actualizar y el producto con la información actualizada se muestra correctamente a los usuarios.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
-
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Colonia para perros"        |        "Colonia para perros"        |
+| description |                        Una buena colonia            |      Colonia para perros     |
+|  urlImage   |                        http://www.imageproduct.com            |     http://www.imageproduct.com    |
+|    stock    |                 4                  |                  10                 |
+|  unitPrice  |               20.00                |                20.00               |
+|  category   |                     Pets               |                Pets                |
+|  available  |               True|                True               |
 * **Negativo:** El administrador del  sistema accede a la sección de administración del sistema, selecciona "actualizar productos", hace clic sobre el producto "colonia para perros", deja vacío el campo de Stock, pulsa sobre el botón de actualizar y se le muestra un mensaje informando de que toda la información debe ser rellenada en el formulario.
 
-|Entidad|Entrada|Salida|
-|:-----:|:-----:|:----:|
-|       |       |      |
-|       |       |      |
+|   Product   |              Entrada               |               Salida               |
+| :---------: | :--------------------------------: | :--------------------------------: |
+|    name     |        "Colonia para perros"        |        "Colonia para perros"        |
+| description |                        Una buena colonia            |      Colonia para perros     |
+|  urlImage   |                        http://www.imageproduct.com            |     http://www.imageproduct.com    |
+|    stock    |                                   |                                  |
+|  unitPrice  |               20.00                |                20.00               |
+|  category   |                     Pets               |                Pets                |
+|  available  |               True|                True               |
 
 ***
 
