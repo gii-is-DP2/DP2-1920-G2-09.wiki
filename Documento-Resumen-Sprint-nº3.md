@@ -15,3 +15,5 @@ P2: Alejandro Blanco Pérez y Carlos Cruz Martínez
 P3: Adrián Fernández Fernández y Maria de Gracia Piñero Pastor
 
 **A parte de la creación de los archivos señalados también se han modificado otros para poder implementar las funcionalidades**
+
+# Desarrollo de cada uno de los criterios de aceptación
