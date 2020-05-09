@@ -73,14 +73,14 @@ Análisis retrospectivo de la Pareja 2 sobre el segundo Sprint:
 
 ***
 
-**Pareja 3 Miembros:** María de Gracia Piñero Pastor () y Adrián Fernández Fernández ()
+**Pareja 3 Miembros:** María de Gracia Piñero Pastor (5) y Adrián Fernández Fernández (5)
 
 Esta pareja ha realizado un esfuerzo total de 5 horas.
 
 Análisis retrospectivo de la Pareja 3 sobre el segundo Sprint
 
-**Que seguir haciendo:** 
+**Que seguir haciendo:** Preveer un tiempo "de colchón" para imprevistos, por si aparece algún problema que nos ocupe más tiempo del esperado, poder solventarlo y llegar a tiempo al "Milestone"
 
-**Que dejar de hacer:** 
+**Que dejar de hacer:** No consultar a los compañeros cuando nos quedamos atascados en un problema. Esto solo ralentiza la implementación del proyecto.
 
-**Que empezar a hacer:** 
+**Que empezar a hacer:** Desglosar y planificar la implementación de las funciones para una mejor organización y eficiencia.
