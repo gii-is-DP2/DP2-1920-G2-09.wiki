@@ -1,5 +1,5 @@
 
-# RESUMEN DEL SPRINT 1 DEL GRUPO 9
+# RESUMEN DEL SPRINT 2 DEL GRUPO 9
 ## Nos presentamos con un nivel **2** de aplicación con un total de **6** nuevas entidades que se usan en el proyecto y **25** historias de usuario.
 
 ## Introducción 
@@ -47,7 +47,7 @@ Finalmente hemos implementado diversas pruebas unitarias parametrizadas para pro
 
 ## Horas de trabajo y retrospectiva por parejas
 
-El Primer Sprint ha ido bastante mejor de lo esperado. Hemos tenido dificultades, retrasos y varias dudas, pero hemos sabido solventar todo eficientemente. 
+El Segundo Sprint ha ido bastante mejor de lo esperado. Hemos tenido dificultades, retrasos y varias dudas, pero hemos sabido solventar todo eficientemente. 
 Una de las ventajas claras del trabajo en pareja es que obtienes el feedback de otra persona al momento de la programación. Esto agiliza mucho las revisiones.
 
 ***
