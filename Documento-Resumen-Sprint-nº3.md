@@ -65,11 +65,11 @@ Esta pareja ha realizado un esfuerzo total de **** horas.
 
 Análisis retrospectivo de la Pareja 2 sobre el segundo Sprint:
 
-**Que seguir haciendo:** 
+**Que seguir haciendo:** Mantener el ritmo de trabajo actual, con la buena calendarización realizada hasta el momento.
 
-**Que dejar de hacer:** 
+**Que dejar de hacer:** Dar por finalizadas partes del desarrollo sin revisar el formato del código, provocando que algunas partes no estén bajo el formato común del grupo y dificultando la legibilidad del mismo.
 
-**Que empezar a hacer:**
+**Que empezar a hacer:** Llevar la teoría a aplicar durante la sesión vista de forma previa a la misma para maximizar la eficacia del tiempo invertido en el desarrollo y no invertir una parte del mismo en revisar el contenido subido.
 
 ***
 
