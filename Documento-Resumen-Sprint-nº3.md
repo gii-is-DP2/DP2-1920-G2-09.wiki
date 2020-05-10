@@ -73,7 +73,7 @@ Análisis retrospectivo de la Pareja 2 sobre el segundo Sprint:
 
 ***
 
-**Pareja 3 Miembros:** María de Gracia Piñero Pastor (10) y Adrián Fernández Fernández (10)
+**Pareja 3 Miembros:** María de Gracia Piñero Pastor (12) y Adrián Fernández Fernández (11)
 
 Esta pareja ha realizado un esfuerzo total de 20 horas.
 
