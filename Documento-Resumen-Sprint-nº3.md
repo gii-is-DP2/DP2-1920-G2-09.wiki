@@ -45,9 +45,9 @@ El Tercer Sprint se ha desarrollado según lo previsto, terminando todos el cont
 De nuevo la programación en pareja ha sido clave para agilizar el proceso de programación gracias a la detección de errores por el miembro de la pareja que no programaba. La comunicación dentro del equipo ha sido excelente y consideramos que es uno de los aspectos que nos ha ayudado a terminar este sprint en un buen tiempo.
 
 
-**Pareja 1** Miembros: Francisco Javier Romero González-Regueral (21) y Francisco Antonio Arroyo Aponte ()
+**Pareja 1** Miembros: Francisco Javier Romero González-Regueral (21) y Francisco Antonio Arroyo Aponte (18)
 
-Esta pareja ha realizado un esfuerzo total de **21+** horas.
+Esta pareja ha realizado un esfuerzo total de **39** horas.
 
 Análisis retrospectivo de la Pareja 1 sobre el primer Sprint:
 
