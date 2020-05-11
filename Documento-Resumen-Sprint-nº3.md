@@ -61,7 +61,7 @@ Análisis retrospectivo de la Pareja 1 sobre el primer Sprint:
 
 **Pareja 2** Miembros: Carlos Cruz Martínez (19) y Alejandro Blanco Pérez (19)
 
-Esta pareja ha realizado un esfuerzo total de 38 horas.
+Esta pareja ha realizado un esfuerzo total de **38** horas.
 
 Análisis retrospectivo de la Pareja 2 sobre el segundo Sprint:
 
@@ -75,7 +75,7 @@ Análisis retrospectivo de la Pareja 2 sobre el segundo Sprint:
 
 **Pareja 3 Miembros:** María de Gracia Piñero Pastor (12) y Adrián Fernández Fernández (11)
 
-Esta pareja ha realizado un esfuerzo total de 20 horas.
+Esta pareja ha realizado un esfuerzo total de **23** horas.
 
 Análisis retrospectivo de la Pareja 3 sobre el segundo Sprint
 
