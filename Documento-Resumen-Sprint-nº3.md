@@ -59,9 +59,9 @@ Análisis retrospectivo de la Pareja 1 sobre el primer Sprint:
 
 ***
 
-**Pareja 2** Miembros: Carlos Cruz Martínez () y Alejandro Blanco Pérez ()
+**Pareja 2** Miembros: Carlos Cruz Martínez (19) y Alejandro Blanco Pérez (19)
 
-Esta pareja ha realizado un esfuerzo total de **** horas.
+Esta pareja ha realizado un esfuerzo total de 38 horas.
 
 Análisis retrospectivo de la Pareja 2 sobre el segundo Sprint:
 
